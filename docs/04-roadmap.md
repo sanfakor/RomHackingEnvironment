@@ -18,7 +18,7 @@ Die Roadmap beschreibt die Planungs- und spätere Umsetzungsreihenfolge. Die akt
 - Werkzeug- und Editorgruppen auf gemeinsame Modulverträge abbilden (Dokument 28)
 - Emulatoren und Debugger nach Plattformfamilien erfassen und capability-basiert bewerten (Dokument 26)
 - MAME-Metadaten, Set-Beziehungen, BIOS, CHD und Set-Modi analysieren
-- Editor- und Formatwerkzeuge vergleichen
+- Editor- und Formatwerkzeuge vergleichen\n- Format- und Kompressionsfamilien mit P0–P3-Priorität und Adapterverträgen katalogisieren (Dokument 29)\n- Evidenzklassen, Claim-IDs, Testdatenrechte und synthetische Fixture-Strategie verbindlich festlegen (Dokument 30)
 - Lizenz-, Sicherheits- und Offline-Betrieb prüfen
 
 **Ergebnis:** Integrations- und Supportmatrix.
@@ -32,7 +32,7 @@ Die Roadmap beschreibt die Planungs- und spätere Umsetzungsreihenfolge. Die akt
 - Gemeinsame Domänenobjekte, Modulverträge und Schema-Versionierung definieren (Dokumente 23 und 28)
 - Checkpoint-, Aufgaben- und Wiederherstellungsmodell des Entwicklungsagenten festlegen (Dokument 24)
 - Build-, Test-, Referenzdaten- und Releaseanforderungen festlegen (Dokument 25)
-- Anforderungen, Spezifikationen und Abnahmekriterien vollständig rückverfolgen
+- Anforderungen, Spezifikationen und Abnahmekriterien vollständig rückverfolgen\n- Format-, Parser-, Round-trip- und Evidenzabnahmekriterien (AC-099–105) in die Testplanung übernehmen
 
 **Ergebnis:** vollständige technische Spezifikation und ADRs.
 

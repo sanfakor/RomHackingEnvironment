@@ -159,7 +159,8 @@ Jeder Testfall muss Eingabedaten, Vorbedingungen, Schritte, erwartetes Ergebnis,
 |---|---|---|
 | AC-106 | MAME-Treiber-Provenienz | Jede aus MAME abgeleitete Plattform-/Set-/Adress-/ROM-Regionsaussage referenziert Treiberpfad, Release/Commit, Symbol/Fundstelle und Geltungsbereich; Emulationsannahmen werden nicht als ungeprüfte Hardwarefakten ausgegeben. |
 | AC-107 | Multi-CPU-/Buskontext | Profile mit mehreren CPUs, Geräten oder Bussen können Register, Speicher, DMA und Debugbeobachtungen eindeutig Instanz und Adressraum zuordnen; Aliase und Mehrdeutigkeiten werden explizit dargestellt. |
-| AC-108 | ROM-Regionsrekonstruktion | ROM-Regionen mit Interleave, Continue, Reload, Swap oder sonstigen Ladeoperationen lassen sich deterministisch rekonstruieren und gegen definierte synthetische Fixtures prüfen. |\n| AC-109 | MAME-Quelllandkarten-Vollständigkeit | Für jeden priorisierten MAME-Referenzfall sind alle relevanten Treiber- und abhängigen Gerätequellen mit gepinntem Commit, Pfad, Blob-SHA, Symbol/Fundstelle, Geltungsbereich und dokumentierten Emulationsgrenzen erfasst; offene Quellenlücken bleiben sichtbar. |
+| AC-108 | ROM-Regionsrekonstruktion | ROM-Regionen mit Interleave, Continue, Reload, Swap oder sonstigen Ladeoperationen lassen sich deterministisch rekonstruieren und gegen definierte synthetische Fixtures prüfen. |
+| AC-109 | MAME-Quelllandkarten-Vollständigkeit | Für jeden priorisierten MAME-Referenzfall sind alle relevanten Treiber- und abhängigen Gerätequellen mit gepinntem Commit, Pfad, Blob-SHA, Symbol/Fundstelle, Geltungsbereich und dokumentierten Emulationsgrenzen erfasst; offene Quellenlücken bleiben sichtbar. |
 
 
 ## 14. Plattformprofil- und Archivdatenabnahme

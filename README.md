@@ -7,7 +7,8 @@ Die RomHackingEnvironment (RHE) wird als kostenlose Open-Source-IDE für ROM-Hac
 Dieses Repository enthält ausschließlich die **Planung und Spezifikation**. Die Anwendung wird hier noch nicht programmiert. Die technische Grundrichtung ist C++20 für die Engine, Qt 6 für die Benutzeroberfläche und CMake für den Build; Zielbetriebssysteme sind Windows, Linux und macOS.
 
 ## Verbindliche Produktgrundsätze
-- Vollständige ROM-Hacking-Arbeitsumgebung mit spezialisierten Editoren und Werkzeugen.
+- Vollständige ROM-Hacking-Arbeitsumgebung mit spezialisierten, integrierten Editoren und Werkzeugen.
+- Universeller Zielumfang; Plattformen werden transparent nach tatsächlicher Fähigkeit und Testnachweis eingestuft.
 - KI ist optional. Kernfunktionen müssen offline und vollständig ohne KI/Cloud nutzbar sein.
 - MAME-Integration einschließlich korrekter Verwaltung komplexer Arcade-ROM-Sets.
 - Nicht-destruktive Arbeitsweise und konsequenter Schutz der Originaldateien.
@@ -15,17 +16,28 @@ Dieses Repository enthält ausschließlich die **Planung und Spezifikation**. Di
 - Autonomer Entwicklungsagent als optionales Werkzeug für Bauen, Testen, Fehleranalyse und Dokumentation.
 
 ## Dokumentation
-- [Projektauftrag](docs/00-projektauftrag.md)
-- [Umfang und Plattformabdeckung](docs/01-umfang-und-plattformen.md)
-- [Funktionale Anforderungen](docs/02-funktionale-anforderungen.md)
-- [Architekturkonzept](docs/03-architekturkonzept.md)
-- [Roadmap](docs/04-roadmap.md)
-- [Offene Entscheidungen](docs/05-offene-entscheidungen.md)
-- [Editoren und Werkzeugmodule](06-editoren-und-werkzeugmodule.md)
-- [MAME und Arcade-ROM-Verwaltung](07-mame-und-arcade-romverwaltung.md)
-- [KI und autonomer Entwicklungsagent](08-ki-und-entwicklungsagent.md)
-- [Sicherheit und Arbeitsweise](09-sicherheit-und-arbeitsweise.md)
-- [Plugin- und Erweiterungssystem](10-plugin-system.md)
-- [Plattform- und Kompatibilitätsmatrix](11-plattformmatrix.md)
 
-**Projektstatus:** Anforderungs- und Architekturplanung. Keine Anwendungsimplementierung.
+| Dokument | Inhalt |
+|---|---|
+| [Projektauftrag](docs/00-projektauftrag.md) | Vision, Ziele und Leitlinien |
+| [Umfang und Plattformabdeckung](docs/01-umfang-und-plattformen.md) | Systemfamilien und Medien |
+| [Funktionale Anforderungen](docs/02-funktionale-anforderungen.md) | Funktionale Anforderungen FR |
+| [Architekturkonzept](docs/03-architekturkonzept.md) | Technische und logische Architektur |
+| [Roadmap](docs/04-roadmap.md) | Planungs- und spätere Umsetzungsphasen |
+| [Offene Entscheidungen](docs/05-offene-entscheidungen.md) | Noch nicht festgelegte Detailfragen |
+| [Editoren und Werkzeugmodule](docs/06-editoren-und-werkzeugmodule.md) | Modulübersicht und gemeinsame Regeln |
+| [MAME und Arcade-ROM-Verwaltung](docs/07-mame-und-arcade-romverwaltung.md) | Arcade-Sets, Abhängigkeiten und Debugging |
+| [KI und autonomer Entwicklungsagent](docs/08-ki-und-entwicklungsagent.md) | Optionale KI-Funktionen |
+| [Sicherheit und Arbeitsweise](docs/09-sicherheit-und-arbeitsweise.md) | Schutz- und Berechtigungsmodell |
+| [Plugin- und Erweiterungssystem](docs/10-plugin-system.md) | Erweiterungsschnittstellen |
+| [Plattform- und Kompatibilitätsmatrix](docs/11-plattformmatrix.md) | Plattformfamilien und Fähigkeitsstufen |
+| [Detaillierte Editor-Spezifikationen](docs/12-editor-spezifikationen.md) | Datenmodelle, Workflows und Validierung |
+| [Prioritäten und Abhängigkeiten](docs/13-prioritaeten-und-abhaengigkeiten.md) | Planungsreihenfolge und Modulabhängigkeiten |
+| [Abnahmekriterien](docs/14-abnahmekriterien.md) | Messbare Produkt- und Qualitätskriterien |
+| [Anforderungsnachverfolgung](docs/15-anforderungsnachverfolgung.md) | FR-zu-Modul-zu-Abnahme-Zuordnung |
+
+## Planungsstatus
+
+**Dieses Repository bleibt bis zu einer ausdrücklichen Freigabe ein Planungsrepository.** Dokumente dürfen spezifiziert, geprüft und überarbeitet werden. Es werden hier keine Anwendungsquelltexte, Build-Skripte oder lauffähigen Prototypen erstellt.
+
+Die technische Grundrichtung lautet C++20, Qt 6 und CMake. Konkrete Bibliotheken, Datenbank, Plugin-IPC, Lizenz und weitere nicht entschiedene Details werden nicht vorweggenommen.

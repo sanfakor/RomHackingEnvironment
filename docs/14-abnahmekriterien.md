@@ -160,3 +160,14 @@ Jeder Testfall muss Eingabedaten, Vorbedingungen, Schritte, erwartetes Ergebnis,
 | AC-106 | MAME-Treiber-Provenienz | Jede aus MAME abgeleitete Plattform-/Set-/Adress-/ROM-Regionsaussage referenziert Treiberpfad, Release/Commit, Symbol/Fundstelle und Geltungsbereich; Emulationsannahmen werden nicht als ungeprüfte Hardwarefakten ausgegeben. |
 | AC-107 | Multi-CPU-/Buskontext | Profile mit mehreren CPUs, Geräten oder Bussen können Register, Speicher, DMA und Debugbeobachtungen eindeutig Instanz und Adressraum zuordnen; Aliase und Mehrdeutigkeiten werden explizit dargestellt. |
 | AC-108 | ROM-Regionsrekonstruktion | ROM-Regionen mit Interleave, Continue, Reload, Swap oder sonstigen Ladeoperationen lassen sich deterministisch rekonstruieren und gegen definierte synthetische Fixtures prüfen. |\n| AC-109 | MAME-Quelllandkarten-Vollständigkeit | Für jeden priorisierten MAME-Referenzfall sind alle relevanten Treiber- und abhängigen Gerätequellen mit gepinntem Commit, Pfad, Blob-SHA, Symbol/Fundstelle, Geltungsbereich und dokumentierten Emulationsgrenzen erfasst; offene Quellenlücken bleiben sichtbar. |
+
+
+## 14. Plattformprofil- und Archivdatenabnahme
+
+| ID | Kriterium | Abnahmebedingung |
+|---|---|---|
+| AC-110 | TOSEC-DAT-Integration | Lokale TOSEC-DAT-Stände können versioniert importiert, validiert und verglichen werden; jeder Treffer ist auf DAT-Version, Eintrag, Größe und verfügbare Prüfsummen zurückführbar. |
+| AC-111 | TOSEC-Evidenzgrenze | TOSEC-Treffer werden ausschließlich als Archiv-/Software-/Firmwareidentifikation verwendet und nicht ohne unabhängige Evidenz als Hardware-, Authentizitäts- oder Lizenznachweis ausgegeben. |
+| AC-112 | Referenzumfang | Die erste Referenzserie besteht exakt aus NES, SNES, Mega Drive, Game Boy, Saturn, CPS-2, CPS-3, Neo Geo MVS, NAOMI und PlayStation 1; Heim-/Retrocomputer sind als spätere Erweiterung gekennzeichnet. |
+| AC-113 | Referenzidentität | Jedes Referenzprofil dokumentiert Modell, Boardrevision, Region und BIOS-/Firmwareidentität oder kennzeichnet den jeweiligen Wert mit Begründung als unbekannt/nicht anwendbar. |
+| AC-114 | Referenzquellenabgleich | Kritische Hardwareclaims eines Referenzprofils werden zwischen gepinntem MAME-Stand, geeigneten Primärquellen und unabhängiger Analyse abgeglichen; TOSEC wird nur für passende Archiv-/Softwareidentitätsfragen herangezogen. |

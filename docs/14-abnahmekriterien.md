@@ -133,3 +133,8 @@ Jeder Testfall muss Eingabedaten, Vorbedingungen, Schritte, erwartetes Ergebnis,
 | AC-092 | Testdatenrechte | Jede öffentliche Referenz-/Testdatei besitzt dokumentierte Herkunft und rechtliche Nutzbarkeit. |
 | AC-093 | Sicherheitsprüfung | Pfadgrenzen, Originalschutz, Pluginrechte, Geheimnisschutz und Netzwerkopt-in bestehen automatisierte Tests. |
 | AC-094 | Release-Nachweis | Releaseartefakte sind zu Commit, Version, Testresultaten und Abhängigkeitsinventar zurückverfolgbar. |
+
+| AC-095 | Referenzprofil-Vollständigkeit | Jeder der zehn Referenzfälle besitzt konkrete Modell-/Boardrevision, Komponenten, Speicher-/Adressräume, Medien, Schutzmerkmale, Quellenstand und offene Punkte; nicht bekannte Werte sind ausdrücklich markiert. |
+| AC-096 | Referenzprofil-Tests | Jedes Referenzprofil besitzt synthetische Positiv-, Negativ-, Grenz- und Mehrdeutigkeitstests; rechtlich nutzbare Echtdaten sind separat belegt. |
+| AC-097 | Modulvertragsabdeckung | Jedes Werkzeugmodul aus D06/D12 besitzt einen Modulvertrag mit Eingaben, Ausgaben, Fähigkeiten, Invarianten, Fehlern, Berechtigungen und Validierung. |
+| AC-098 | Modulübergreifende Abläufe | Die in D28 definierten Editor-/Emulator-/Patch-Workflows bestehen Integrationstests mit nachvollziehbarer Provenienz und unveränderten Originalen. |

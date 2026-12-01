@@ -44,7 +44,22 @@ Der Entwicklungsagent darf innerhalb einer isolierten Arbeitsumgebung autonom it
 ## 7. Offline- und Ausfallverhalten
 Fehlende KI, Netzwerkzugang oder Modellkontingente dürfen keine Kernfunktion blockieren. Agentenaufgaben müssen pausierbar sein; Zwischenergebnisse, Logs und offene Arbeit müssen erhalten bleiben.
 
-## 8. Abnahmekriterien
+## 8. Modellunabhängiger Entwicklungsvertrag
+
+Der Entwicklungsagent darf nicht von einem bestimmten Modellanbieter, einer bestimmten Modellfamilie oder einem einzelnen Chatverlauf abhängen. Die Orchestrierung stellt ihm versionierte Aufgaben, Spezifikationen, Repository-Zustand, Schnittstellenverträge, Testbefehle und Abnahmekriterien bereit.
+
+Verbindliche Grundsätze:
+- **Modellwechsel:** Aufgabenstatus, Entscheidungen, geänderte Dateien, Testergebnisse und nächste Schritte werden außerhalb des Modellkontexts dauerhaft gespeichert.
+- **Kontextübergabe:** Ein neues Modell muss eine Aufgabe allein anhand des Aufgabenpakets und des dokumentierten Projektzustands fortsetzen können.
+- **Werkzeugneutralität:** Modelle erhalten Werkzeuge über einen dokumentierten, austauschbaren Werkzeugvertrag; keine Modellanbieter-spezifische Funktion darf eine Kernfähigkeit voraussetzen.
+- **Belegpflicht:** Aussagen über Build, Tests, Dateien oder Repository-Zustand müssen auf tatsächlich ausgeführte Werkzeuge und deren Ergebnisse zurückgehen.
+- **Begrenzte Autonomie:** Der Agent darf innerhalb freigegebener Aufgaben eigenständig planen, implementieren, testen und korrigieren. Er darf Anforderungen nicht stillschweigend ändern.
+- **Keine Scheinerfolge:** Fehlende Testumgebung, nicht verfügbare Abhängigkeiten oder übersprungene Tests müssen als Blockade bzw. Einschränkung ausgewiesen werden.
+- **Fortsetzbare Arbeit:** Jeder sinnvolle Zwischenstand wird mit Status, Änderungen, offenen Punkten und nächstem Schritt persistiert.
+
+Die konkrete Ausführungssteuerung, Aufgabenstruktur, Entscheidungsklassen, Fehlerbehandlung und Übergabe sind in [16 – Autonomer Entwicklungsprozess](16-autonomer-entwicklungsprozess.md) verbindlich spezifiziert.
+
+## 9. Abnahmekriterien
 - Die IDE startet und arbeitet vollständig ohne KI.
 - Externe KI ist nicht aktiv, solange der Nutzer sie nicht konfiguriert und aktiviert hat.
 - Lokale KI kann ohne Cloud genutzt werden, sofern ein passendes Modell installiert ist.

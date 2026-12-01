@@ -48,3 +48,19 @@ Jede Schemafamilie ist versioniert. Module deklarieren unterstützte Versionen. 
 
 ## 11. Abnahme
 Alle Module verwenden dieselben Identitäten und Begriffe; Änderungen sind atomar und konfliktbewusst; Herkunft/Audit sind rekonstruierbar; API-/Schema-Versionierung und Migration sind spezifiziert.
+
+
+## 12. Ergänzungen aus den vertieften Referenzfällen (D31)
+
+Die Referenzfälle zeigen, dass generische Plattform-/Adressmodelle zusätzliche Identitäts- und Laufzeitdimensionen benötigen. Folgende Erweiterungen sind verbindlich zu berücksichtigen:
+
+- **PlatformProfile:** Board-/Modellrevision, Region, BIOS-/Firmwareidentität, MAME machine-/driver-ID und gepinnter Quellstand.
+- **AddressSpace:** CPU-/Geräteinstanz, Bus, Adressbreite, Endianness, Alias-/Cache-Sicht und Zugriffsmasken.
+- **AddressMapping:** Mappingmodus, Bankzustand, Registerabhängigkeit, Mirrorregel, Gültigkeitsbereich und Rückabbildbarkeit.
+- **HardwareDevice:** Instanz-ID, Busanschluss, Registerräume, DMA-/Interruptfähigkeiten und Timing-Evidenzstatus.
+- **RomRegion:** MAME-Regionsname, CPU-/Busbezug, Byteordnung, Ladeoperationen, CRC/SHA1 und Provenienz.
+- **MediaSet:** BIOS-/Device-/Parent-/Clone-/CHD-/CD-Abhängigkeiten sowie MAME-Setdefinitionsversion.
+- **DerivedArtifact:** Quellartefakte, Transformation, Parameter, Schlüsselreferenz (niemals Klartextschlüssel), Tool-/Profilversion und Hash.
+- **DebugObservation:** Emulatorbuild, Session, CPU-/Geräteinstanz, Frame/Zeit, Adressraum und aktiver Mappingzustand.
+
+Diese Felder sind je nach Objekt Pflicht oder optional, müssen aber explizit als nicht vorhanden/unbekannt darstellbar sein. Ein fehlender Wert darf nicht durch einen geratenen Default ersetzt werden.

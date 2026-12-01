@@ -102,16 +102,19 @@ Die Format- und Testdatenstrategie ist jetzt als verbindliche Spezifikation besc
 D29/D30 beschreiben die Regeln und Nachweispflichten; sie behaupten nicht, dass die genannten Formate bereits implementiert oder vollständig erforscht sind.
 
 
-## Vertiefung nach D31 – Plattformprofile und MAME-Auswertung
+## Vertiefung nach D31/D32 – Plattformprofile und MAME-Auswertung
 
-D31 ergänzt konkrete technische Konsequenzen für SNES-Mapping, Saturn-Multi-Bus/Multi-CPU, CPS-3-Security-/SIMM-/CD-Kette, CPS-2-Artefaktansichten, Neo-Geo-CPU-/ROM-Regionen und NAOMI-Medienvarianten.
+D31 beschreibt die vertieften Plattformfälle. D32 pinnt erstmals einen konkreten MAME-Entwicklungsstand (Commit `415a979d03e3f08b6af54af5203746f5d0385538`, 2026-12-01), identifiziert die aktuellen Treiberpfade für CPS-2, CPS-3, NAOMI, Saturn und Neo Geo und dokumentiert ausgewählte abhängige Gerätequellen mit Blob-SHAs und Zeilenfundstellen. Der aktuelle NAOMI-Haupttreiberpfad ist `src/mame/sega/naomi.cpp`; Board-/GD-ROM-Module sind auf weitere Dateien verteilt.
 
 Noch nicht als abgeschlossen gelten:
-1. Die zehn Referenzfälle benötigen konkrete, revisionsgenaue Modell-/Board- und Regionsidentitäten.
-2. Alle MAME-Treiber müssen auf konkrete Commits/Releases gepinnt und die relevanten Adressmaps, Maschinenkonfigurationen, ROM-/Diskregionen und Init-Pfade mit genauen Fundstellen erfasst werden.
-3. Für NAOMI ist der konkrete aktuelle Treiberpfad im MAME-Quellbaum noch zu identifizieren; historische Forks dienen nur als Recherchehinweis.
-4. Offizielle oder starke Hardwareunterlagen müssen die MAME-Annahmen für Busse, DMA, Timing, Schutz und physische Bestückung gegenprüfen.
-5. Die in D31 beschriebenen Erweiterungen müssen in D23/D28 umgesetzt und mit synthetischen Testvektoren hinterlegt werden.
-6. AC-106 bis AC-108 sind in spätere Verifikations- und Testplanung aufzunehmen.
+1. Die zehn Referenzfälle benötigen konkrete, revisionsgenaue Modell-/Board- und Regionsidentitäten sowie BIOS-/Firmwarestände.
+2. Die gepinnte Quelllandkarte ist ein erster Einstieg; vollständige Funktions-, Makro-, Include- und Gerätepfadanalysen für alle priorisierten Treiber fehlen noch.
+3. CPS-2: Set-/BIOS-/Key-/Decryptpfade und Varianten vollständig erfassen.
+4. CPS-3: SIMM-Zuordnung, CD-Image-/Tracksemantik und Security-Cart-/Schlüsselzustand vertiefen.
+5. NAOMI: ROM-Boardvarianten, GD-ROM/DIMM-Lebenszyklus und vollständige DMA-Pfade analysieren.
+6. Saturn: alle CPU-/Bus-/SCU-/VDP-/SCSP-/CD-Gerätequellen und Adressräume vervollständigen.
+7. Neo Geo: BIOS-Varianten, P/M/S/C/V-Regionen, Decrypt-/Bankingpfade und MVS-Boardrevisionen vervollständigen.
+8. Offizielle oder starke Hardwareunterlagen müssen MAME-Annahmen zu Bussen, DMA, Timing, Schutz und physischer Bestückung gegenprüfen.
+9. Relevante Einzelbehauptungen in D30 als Claims mit exakter Fundstelle, Geltungsbereich und Evidenzstatus erfassen; AC-106 bis AC-109 in die spätere Verifikation übernehmen.
 
-D31 ist eine vertiefte Spezifikation auf Basis sichtbarer Recherchequellen, aber noch kein vollständiges Claim-Register mit gepinnten Commits und exakten Codefundstellen.
+D32 ist eine commit-gepinnte Quellenlandkarte und erste Treiberauswertung, kein vollständiges Claim-Register und keine vollständige Hardwareverifikation.

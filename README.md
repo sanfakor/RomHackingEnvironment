@@ -35,6 +35,11 @@ Dieses Repository enthält ausschließlich die **Planung und Spezifikation**. Di
 | [Prioritäten und Abhängigkeiten](docs/13-prioritaeten-und-abhaengigkeiten.md) | Planungsreihenfolge und Modulabhängigkeiten |
 | [Abnahmekriterien](docs/14-abnahmekriterien.md) | Messbare Produkt- und Qualitätskriterien |
 | [Anforderungsnachverfolgung](docs/15-anforderungsnachverfolgung.md) | FR-zu-Modul-zu-Abnahme-Zuordnung |
+| [Autonomer Entwicklungsprozess](docs/16-autonomer-entwicklungsprozess.md) | Modellunabhängiger Agentenvertrag und Ablauf |
+| [Plattformfamilien-Katalog](docs/17-plattformfamilien-katalog.md) | Systemklassen, Hardwareprofile und Abdeckungsstrategie |
+| [CPU- und Hardwarearchitekturen](docs/18-cpu-und-hardwarearchitekturen.md) | Prozessoren, Speicher- und Busmodelle |
+| [Emulator- und Debugger-Integrationen](docs/19-emulator-debugger-integrationen.md) | Adapterfähigkeiten und Integrationsverträge |
+| [Entwicklungsagent-Abnahmekriterien](docs/20-entwicklungsagent-abnahmekriterien.md) | Messbare Autonomie- und Übergabekriterien |
 
 ## Planungsstatus
 

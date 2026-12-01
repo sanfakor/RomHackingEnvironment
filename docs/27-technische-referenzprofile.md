@@ -1,4 +1,4 @@
-# Technische Referenzprofile – zehn Plattformfälle
+# Technische Referenzprofile – technische Studienfälle und historische Baseline\n\n> **Geltungshinweis (2026-12-01):** Die verbindliche Auswahl der zehn Referenzplattformen für den ersten Planungsentwurf wurde nachträglich in [D33 – Plattformprofile und Referenzkonfigurationen](33-plattformprofile-und-referenzkonfigurationen.md) festgelegt. D33 hat Vorrang, falls die hier dokumentierten früheren Studienfälle (u. a. Atari Lynx, Commodore 64 und PC Engine) von der neuen Auswahl abweichen. Heim-/Retrocomputer sind nicht Teil des ersten Planungsumfangs. Die nachfolgenden technischen Studienprofile bleiben Recherchematerial und dürfen nicht als aktuelle Auswahl der zehn Abnahme-Referenzfälle interpretiert werden.\n\n# Technische Referenzprofile – zehn Plattformfälle
 
 ## 1. Zweck und Status
 Dieses Dokument konkretisiert die zehn Referenzfälle aus D22. Es ist eine Spezifikationsbaseline, keine Implementierungs- oder Supportaussage. Hardwareangaben sind bewusst auf die jeweilige Quelle und den jeweiligen Revisionsumfang begrenzt. Wo verlässliche Details fehlen, steht „offen“ statt einer geratenen Angabe.

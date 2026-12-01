@@ -40,6 +40,12 @@ Dieses Repository enthält ausschließlich die **Planung und Spezifikation**. Di
 | [CPU- und Hardwarearchitekturen](docs/18-cpu-und-hardwarearchitekturen.md) | Prozessoren, Speicher- und Busmodelle |
 | [Emulator- und Debugger-Integrationen](docs/19-emulator-debugger-integrationen.md) | Adapterfähigkeiten und Integrationsverträge |
 | [Entwicklungsagent-Abnahmekriterien](docs/20-entwicklungsagent-abnahmekriterien.md) | Messbare Autonomie- und Übergabekriterien |
+| [Grafik-, Audio- und Speicherarchitekturen](docs/21-grafik-audio-und-speicherarchitekturen.md) | Grafikchips, Audiochips, Busse und Mapping |
+| [Plattform-Referenzkatalog](docs/22-plattform-referenzkatalog.md) | Konkrete Konsolen-, Computer- und Arcadefamilien |
+| [Datenmodelle und Modulverträge](docs/23-datenmodelle-und-modulvertraege.md) | Gemeinsame Domänenobjekte und Schnittstellenverträge |
+| [Agentenstatus und Wiederherstellung](docs/24-entwicklungsagent-status-und-wiederherstellung.md) | Checkpoints, Modellwechsel und Recovery |
+| [Build-, Test- und Release-Spezifikation](docs/25-build-test-und-release-spezifikation.md) | Buildmatrix, Testpyramide, CI und Release |
+| [Werkzeugbewertung](docs/26-emulator-und-reverse-engineering-werkzeugbewertung.md) | Dokumentationsbasierte Bewertung von Emulatoren und RE-Werkzeugen |
 
 ## Planungsstatus
 

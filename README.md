@@ -63,9 +63,12 @@ RHE is being planned and documented with substantial assistance from AI. AI cont
 | [Modulweise Daten- und Schnittstellenverträge](docs/28-modulweise-daten-und-schnittstellenvertraege.md) | Eingaben, Ausgaben, Fähigkeiten und Invarianten jedes Werkzeugmoduls |
 | [Format- und Kompressionskatalog](docs/29-format-und-kompressionskatalog.md) | Formatfamilien, Prioritäten und Adapteranforderungen |
 | [Evidenz- und Testdatenregister](docs/30-evidenz-und-testdatenregister.md) | Quellenqualität, Claims, Testdatenrechte, TOSEC-Archivmetadaten und Testnachweise |
-| [Vertiefte Referenzfälle und MAME-Quellcodeauswertung](docs/31-vertiefte-referenzfaelle-und-mame-quellcodeauswertung.md) | SNES, Saturn, CPS-2/3, Neo Geo, NAOMI und systematische MAME-Treiberanalyse |\n| [Gepinnte MAME-Quelllandkarte](docs/32-gepinnte-mame-quelllandkarte.md) | Commit-gepinnte MAME-Treiberpfade, Blob-IDs, Fundstellen und offene Prüfungen |
+| [Vertiefte Referenzfälle und MAME-Quellcodeauswertung](docs/31-vertiefte-referenzfaelle-und-mame-quellcodeauswertung.md) | SNES, Saturn, CPS-2/3, Neo Geo, NAOMI und systematische MAME-Treiberanalyse |
+| [Gepinnte MAME-Quelllandkarte](docs/32-gepinnte-mame-quelllandkarte.md) | Commit-gepinnte MAME-Treiberpfade, Blob-IDs, Fundstellen und offene Prüfungen |
 
-| [Plattformprofile und Referenzkonfigurationen](docs/33-plattformprofile-und-referenzkonfigurationen.md) | Zehn festgelegte Konsolen-/Handheld-/Arcade-Referenzfälle und konkrete Profilidentitäten |\n\n## Planungsstatus
+| [Plattformprofile und Referenzkonfigurationen](docs/33-plattformprofile-und-referenzkonfigurationen.md) | Zehn festgelegte Konsolen-/Handheld-/Arcade-Referenzfälle und konkrete Profilidentitäten |
+
+## Planungsstatus
 
 **Dieses Repository bleibt bis zu einer ausdrücklichen Freigabe ein Planungsrepository.** Dokumente dürfen spezifiziert, geprüft und überarbeitet werden. Es werden hier keine Anwendungsquelltexte, Build-Skripte oder lauffähigen Prototypen erstellt.
 

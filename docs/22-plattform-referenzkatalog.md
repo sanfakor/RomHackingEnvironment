@@ -18,8 +18,8 @@ Dieser Katalog macht den universellen Anspruch durch konkrete Familien prüfbar.
 ## 3. Handhelds
 Nintendo Game Boy/Color/Advance/DS/3DS; Sega Game Gear/Nomad; Atari Lynx; SNK Neo Geo Pocket/Color; Sony PSP/Vita; NEC TurboExpress; Bandai WonderSwan/Color. Profile müssen Mapper, Save-Speicher, CPU-/GPU-/Audio-SoCs, Medien und Revisionen abbilden.
 
-## 4. Heim- und Retrocomputer
-Commodore PET/VIC-20/C64/C128/Amiga; Atari 400/800/XL/XE/ST/Falcon; Sinclair ZX80/81/Spectrum/QL; Amstrad CPC/PCW; MSX1/2/2+/Turbo R; Apple II/Macintosh; IBM-PC/XT/AT/DOS; Acorn BBC Micro/Archimedes; Sharp X68000; NEC PC-88/98; Fujitsu FM-7/FM Towns. Relevante Kontraste: ROM/RAM-Fenster, Banks/Slots, Custom-Chips, Disketten-/Tape-/Festplattenformate, Co-Prozessoren und Dateisysteme.
+## 4. Heim- und Retrocomputer – spätere Erweiterung
+Heim- und Retrocomputer (z. B. Commodore, Atari, Sinclair, Amstrad, MSX, Apple II, IBM-PC, Sharp X68000 und NEC PC-88/98) sind ausdrücklich nicht Teil der ersten Referenzserie. Sie können nach Abschluss der initialen Konsolen-/Handheld-/Arcade-Planung ergänzt werden.
 
 ## 5. Arcade
 | Hersteller/Familie | Referenzboards | Zu spezifizierende Besonderheiten |
@@ -35,10 +35,10 @@ Commodore PET/VIC-20/C64/C128/Amiga; Atari 400/800/XL/XE/ST/Falcon; Sinclair ZX8
 
 Weitere Kandidaten: Data East, Jaleco, Toaplan, Psikyo, Cave, Raizing, Tecmo, Kaneko, Seibu, Universal, Nichibutsu, Seta, Video System, Technos, Gaelco und weitere.
 
-## 6. Referenzprofile für erste Spezifikationsserie
-Mindestens: (1) 8-Bit-Cartridge mit Mapper; (2) 16-Bit-Konsole mit mehreren Grafiklayern; (3) Handheld mit Mapper und batteriegepuffertem Speicher; (4) 8-Bit-Computer mit ROM/RAM-Fenstern und Diskette; (5) Multi-CPU-System mit Custom-Chips; (6) CD-System mit Dateisystem/Tracks; (7) Neo Geo MVS; (8) CPS-2; (9) CPS-3; (10) Sega NAOMI. Exakte Revisionen und rechtlich nutzbare Testdaten werden separat festgelegt.
+## 6. Referenzprofile für die erste Spezifikationsserie
+Die verbindlichen zehn Referenzfälle sind: (1) Nintendo NES; (2) Nintendo SNES; (3) Sega Mega Drive; (4) Nintendo Game Boy; (5) Sega Saturn; (6) Capcom CPS-2; (7) Capcom CPS-3; (8) SNK Neo Geo MVS; (9) Sega NAOMI; (10) Sony PlayStation 1. Heimcomputer sind nicht Bestandteil dieser ersten Serie.
 
-Die konkreten zehn Referenzfälle werden in [D27 – Technische Referenzprofile](27-technische-referenzprofile.md) beschrieben. Die dort aufgeführten Testfälle sind Spezifikationsanforderungen; sie behaupten keine bereits vorhandenen Test-ROMs oder Implementierungen.
+Die konkreten Plattformidentitäten, Profilfelder und Evidenzanforderungen werden in [D33 – Plattformprofile und Referenzkonfigurationen](33-plattformprofile-und-referenzkonfigurationen.md) verbindlich ausgearbeitet. D27 enthält frühere technische Studienfälle; soweit deren Auswahl von D33 abweicht, ist D33 für die erste Referenzserie maßgeblich. Testfälle sind Spezifikationsanforderungen und behaupten keine bereits vorhandenen Test-ROMs oder Implementierungen.
 
 ## 7. Abdeckungsstatus
 Jeder Eintrag führt kanonische ID, Aliase, Hersteller, Familie, Modell, Revision, Region, Komponenten, Medien, Beziehungen, Quellen, Testdaten, offene Fragen und Status je Werkzeugmodul: nicht untersucht, untersucht, spezifiziert, implementiert, getestet, eingeschränkt oder nicht unterstützt.

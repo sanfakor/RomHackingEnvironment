@@ -1,45 +1,47 @@
 # Roadmap
 
-Die Roadmap beschreibt eine Reihenfolge der Planung und späteren Umsetzung, keine Terminverpflichtung.
+Die Roadmap beschreibt die Planungs- und spätere Umsetzungsreihenfolge. Die aktuelle Repository-Arbeit bleibt auf der Spezifikationsebene.
 
 ## Phase 0 – Anforderungen konsolidieren
-- Nutzerziele und Grenzen abstimmen
-- Plattform- und Arcade-Abdeckung strukturieren
-- Anforderungen priorisieren
-- Begriffe und Artefakttypen vereinheitlichen
-- Annahmen und offene Fragen markieren
+- Produktumfang, Editoren und Plattformfamilien vollständig erfassen
+- Sicherheits- und Offline-Anforderungen festschreiben
+- MAME-ROM-Set-Anforderungen präzisieren
+- Muss-/Soll-/Kann-Prioritäten und Abnahmekriterien festlegen
 
-**Ergebnis:** abgestimmte Anforderungsbasis.
+**Ergebnis:** freigegebene Anforderungsbasis.
 
-## Phase 1 – Werkzeug- und Machbarkeitsanalyse
+## Phase 1 – Plattform- und Werkzeuganalyse
+- Plattformmatrix für Konsolen, Handhelds, Retrocomputer und Arcade aufbauen
 - Emulatoren und Debugger nach Plattformfamilien erfassen
-- MAME-Funktionen und Debugging-Schnittstellen bewerten
-- Reverse-Engineering-Werkzeuge vergleichen
-- ROM-Formate und Patch-Standards katalogisieren
-- Lizenz-, Sicherheits- und Betriebsfragen untersuchen
+- MAME-Metadaten, Set-Beziehungen, BIOS, CHD und Set-Modi analysieren
+- Editor- und Formatwerkzeuge vergleichen
+- Lizenz-, Sicherheits- und Offline-Betrieb prüfen
 
-**Ergebnis:** Integrationsmatrix und belastbare Optionen.
+**Ergebnis:** Integrations- und Supportmatrix.
 
-## Phase 2 – Architekturentscheidungen
-- Kern- und Erweiterungsgrenzen definieren
-- Projekt-, Artefakt- und Wissensmodell festlegen
-- Plugin-/Adapter-Vertrag entwerfen
+## Phase 2 – Detaillierte Produkt- und Architekturplanung
+- Editor-Framework und gemeinsame Dokumentmodelle spezifizieren
+- C++20-/Qt-6-/CMake-Buildarchitektur konkretisieren
+- Plugin- und Adapterverträge entwerfen
 - Sicherheits- und Berechtigungsmodell festlegen
-- Technologien anhand dokumentierter Kriterien bewerten
+- KI-Option und separaten Entwicklungsagenten spezifizieren
+- Datenmodell und Projektstruktur definieren
 
-**Ergebnis:** Architekturentscheidungen (ADRs) mit Begründung.
+**Ergebnis:** vollständige technische Spezifikation und ADRs.
 
-## Phase 3 – Minimaler durchgängiger Arbeitsablauf
-Später einen repräsentativen Ablauf von Projektanlage über Analyse bis Test und Bericht umsetzen.
+## Phase 3 – Kern-IDE und sicherer Dateiarbeitsablauf
+Spätere Implementierungsphase: Projektverwaltung, Originalschutz, Arbeitskopien, Hex-Ansicht, Undo/Redo, Diff und nachvollziehbares Speichern.
 
-## Phase 4 – Plattformabdeckung erweitern
-Weitere Konsolen- und Arcade-Profile, Emulatoren, Debugger, Analyse- und Patch-Werkzeuge sowie automatisierte Vergleichsszenarien ergänzen.
+## Phase 4 – Editor- und Formatmodule
+Grafik/Tile, Map/Level, Text, Audio, Code/Disassembly, Kompression, Dateisysteme, Patches und Assetwerkzeuge schrittweise ergänzen.
 
-## Phase 5 – KI-Orchestrierung und Wissenssystem
-Spezialisierte Agenten, dynamische Teamzusammenstellung, Quellenprüfung, persistentes Projektgedächtnis und getrennte Wissensbereiche ausbauen.
+## Phase 5 – Emulatoren, MAME und Debugging
+MAME-Set-Verwaltung, Arcade-Debugging, weitere Emulatoradapter, Speicher-/Registeransichten, Breakpoints, Traces und automatisierte Vergleichsläufe.
 
-## Phase 6 – Bedienung und Ökosystem
-CLI/TUI und gegebenenfalls GUI vervollständigen, Erweiterungs-SDK dokumentieren, Paketierung und Updates planen sowie Qualität und Sicherheit testen.
+## Phase 6 – Erweiterungen und optionale KI
+Plugin-SDK, lokale/externe KI-Adapter, optionale ROM-Hacking-Agenten und separater autonomer Entwicklungsagent.
 
-## Priorisierung
-Zuerst einen kleinen, vollständigen und nachvollziehbaren Arbeitsablauf definieren. Danach die Plattformabdeckung schrittweise erweitern, ohne die Plattformneutralität des Kerns aufzugeben.
+## Phase 7 – Plattformabdeckung und Veröffentlichung
+Windows/Linux/macOS-Paketierung, Kompatibilitätsmatrix, Dokumentation, Tests, Release-Prozess und Open-Source-Veröffentlichung.
+
+**Wichtig:** Keine Implementierungsphase beginnt, bevor die Planung ausreichend vollständig und vom Projektinhaber freigegeben ist.

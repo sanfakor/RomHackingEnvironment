@@ -2,7 +2,7 @@
 
 ## 1. Ziel und Geltungsbereich
 
-Die RHE soll alle Videospielkonsolen, Handhelds, Retrocomputer und Arcade-Systeme berücksichtigen. Dieser Katalog definiert eine offene Taxonomie, mit der Plattformen erfasst und systematisch spezifiziert werden. Er ist ausdrücklich keine abschließende Liste und keine Beschränkung auf die genannten Beispiele.
+Die RHE besitzt ein langfristig erweiterbares Plattformmodell. Der erste Planungs- und Referenzumfang umfasst Videospielkonsolen, Handhelds und Arcade-Systeme. Heim-/Retrocomputer sind zunächst zurückgestellt und können später ergänzt werden. Dieser Katalog definiert eine offene Taxonomie.
 
 Jede konkrete Plattform wird als Profil mit Hersteller, Systemfamilie, Modell, Revision, Medien, Hardware, Formaten, Emulatoren und Fähigkeitsnachweisen erfasst.
 

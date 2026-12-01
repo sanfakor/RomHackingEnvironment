@@ -138,3 +138,16 @@ Jeder Testfall muss Eingabedaten, Vorbedingungen, Schritte, erwartetes Ergebnis,
 | AC-096 | Referenzprofil-Tests | Jedes Referenzprofil besitzt synthetische Positiv-, Negativ-, Grenz- und Mehrdeutigkeitstests; rechtlich nutzbare Echtdaten sind separat belegt. |
 | AC-097 | Modulvertragsabdeckung | Jedes Werkzeugmodul aus D06/D12 besitzt einen Modulvertrag mit Eingaben, Ausgaben, Fähigkeiten, Invarianten, Fehlern, Berechtigungen und Validierung. |
 | AC-098 | Modulübergreifende Abläufe | Die in D28 definierten Editor-/Emulator-/Patch-Workflows bestehen Integrationstests mit nachvollziehbarer Provenienz und unveränderten Originalen. |
+
+
+## 12. Format-, Kompressions- und Evidenzabnahme
+
+| ID | Kriterium | Abnahmebedingung |
+|---|---|---|
+| AC-099 | Formatadapter-Vertrag | Jeder Formatadapter deklariert Formatvariante, Erkennung, Parameter, Operationen, Grenzen, Rechte, Fehler, Versionen und Testvektoren gemäß D29. |
+| AC-100 | Kompressionssicherheit | Dekompression besitzt überprüfte Größen-/Zeit-/Speicherlimits; fehlerhafte oder übergroße Streams erzeugen kein gültiges Teilartefakt und verändern keine Quelle. |
+| AC-101 | Format-Round-trip | Jeder als verlustfrei deklarierte Encoder besteht Byte-Round-trip-Tests; nicht kanonische Encoder weisen semantische Gleichheit und Abweichungen nach. |
+| AC-102 | Evidenzrückverfolgbarkeit | Jede kritische technische Behauptung ist über Claim-ID, Geltungsbereich, Quellenfundstelle und Evidenzstatus nachvollziehbar. |
+| AC-103 | Testdatenherkunft | Jeder Testdatensatz besitzt Datenklasse, SHA-256, Herkunft, Rechtehinweis, Plattform-/Formatbezug und Speicherortpolicy; unklare Rechte verhindern Veröffentlichung. |
+| AC-104 | Parser-Robustheit | Positiv-, Negativ-, Grenz-, Trunkierungs-, Überlauf- und Mehrdeutigkeitstests sowie geeignete Fuzz-/Property-Tests sind für Parserrisiken dokumentiert. |
+| AC-105 | Quellstand-Pinning | Kritische Quellcode-/Werkzeugreferenzen sind mit Release-/Commit-/Versionskennung gepinnt; bewegliche Branches gelten nicht als abschließender Beleg. |

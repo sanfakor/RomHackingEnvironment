@@ -112,3 +112,24 @@ Jeder Testfall muss Eingabedaten, Vorbedingungen, Schritte, erwartetes Ergebnis,
 - Sicherheits- und Originalschutzkriterien sind Pflichtkriterien; sie können nicht durch Komfort oder Funktionsumfang kompensiert werden.
 - Offene oder nicht getestete Kriterien werden als solche ausgewiesen und nicht als bestanden dargestellt.
 - Die Abnahme des Gesamtprodukts erfordert eine vom Projektinhaber bestätigte Auswahl der Release-Kriterien und Plattformabdeckung.
+
+
+## 11. Erweiterte Architektur-, Hardware- und Agentenabnahme
+
+| ID | Kriterium | Abnahmebedingung |
+|---|---|---|
+| AC-080 | Grafikprofil | Grafikkomponenten, Register, Speicher, Tile-/Pixel-Layout, Palette und Timing sind profil- und revisionsbezogen dokumentiert oder als unbekannt markiert. |
+| AC-081 | Audio-Profil | Audiochips, Register, Kanäle, Sample-/Sequenzformate, Speicher und Synchronisation sind nachvollziehbar beschrieben. |
+| AC-082 | Bus-/Mappingmodell | Lineare, gespiegelte, bankgeschaltete und zustandsabhängige Adressabbildungen werden korrekt und mehrdeutigkeitsbewusst dargestellt. |
+| AC-083 | Laufzeittrennung | Emulator-Laufzeitbeobachtungen werden nicht als statische ROM-Daten gespeichert oder exportiert. |
+| AC-084 | Plattformkatalog | Katalogeinträge unterscheiden klar zwischen gelistet, spezifiziert, implementiert und getestet. |
+| AC-085 | Domänenmodell | Module verwenden stabile Objektidentitäten, Provenienz und versionierte Schemas. |
+| AC-086 | ChangeSet-Atomarität | Bei Konflikt oder Validierungsfehler wird kein Teil einer Änderung unbemerkt angewandt. |
+| AC-087 | Modulvertrag | Jedes Modul deklariert Fähigkeiten, Vorbedingungen, Ein-/Ausgaben, Seiteneffekte, Rechte und Testnachweise. |
+| AC-088 | Checkpoint-Wiederaufnahme | Ein anderer Agent kann einen Checkpoint prüfen, den realen Zustand abgleichen und sicher fortsetzen. |
+| AC-089 | Modellwechsel | Eine Aufgabe kann ohne Chatverlauf und ohne proprietäre Reasoning-Daten von einem anderen Modelladapter übernommen werden. |
+| AC-090 | Freigabeablauf | Abgelaufene oder scope-fremde Freigaben werden bei Wiederaufnahme nicht weiterverwendet. |
+| AC-091 | Buildmatrix | Saubere Builds für Windows, Linux und macOS sind mit dokumentierten Toolchains reproduzierbar. |
+| AC-092 | Testdatenrechte | Jede öffentliche Referenz-/Testdatei besitzt dokumentierte Herkunft und rechtliche Nutzbarkeit. |
+| AC-093 | Sicherheitsprüfung | Pfadgrenzen, Originalschutz, Pluginrechte, Geheimnisschutz und Netzwerkopt-in bestehen automatisierte Tests. |
+| AC-094 | Release-Nachweis | Releaseartefakte sind zu Commit, Version, Testresultaten und Abhängigkeitsinventar zurückverfolgbar. |

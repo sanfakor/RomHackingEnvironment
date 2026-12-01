@@ -85,3 +85,18 @@ Die zehn Referenzfälle sind jetzt als technische Profile strukturiert; die Modu
 6. Den Gesamtplan gegen universellen Plattformumfang, Offlinefähigkeit, Originalschutz und Modellunabhängigkeit auf Widersprüche prüfen.
 
 D27/D28 sind Spezifikationen, keine Implementierungsfreigabe.
+
+
+## Ergänzungen nach D29 und D30
+
+Die Format- und Testdatenstrategie ist jetzt als verbindliche Spezifikation beschrieben. Noch offen bleiben konkrete Auswahl, Priorisierung und Belegarbeit:
+
+1. Für jede P0-Formatfamilie konkrete Versionen/Varianten und synthetische Fixtures definieren.
+2. Für P1/P2-Formate je Referenzplattform die tatsächlich benötigten Varianten und Decoder-/Encodergrenzen bestimmen.
+3. Für alle zehn Referenzprofile Claims, genaue Quellfundstellen und gepinnte MAME-/Emulatorstände ergänzen.
+4. Rechte- und Speicherortmanifest für lokale kommerzielle ROM-/BIOS-Testdaten festlegen; öffentliche Testdaten ausschließlich T0–T2.
+5. Die P0/P1-Formatreihenfolge mit der Produktpriorisierung und den Abhängigkeiten in D13 abgleichen.
+6. Alle AC-IDs und FR-IDs automatisiert auf fehlende oder verwaiste Verknüpfungen prüfen.
+7. ADRs für Lizenz, Persistenz/Projektformat, Plugin-Isolation, Toolchain und Qt-Deployment vorbereiten.
+
+D29/D30 beschreiben die Regeln und Nachweispflichten; sie behaupten nicht, dass die genannten Formate bereits implementiert oder vollständig erforscht sind.

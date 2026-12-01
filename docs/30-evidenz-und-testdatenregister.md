@@ -185,3 +185,79 @@ Die Commit-ID und Dateifundstellen sind in D32 vollständig verlinkt. Die nachfo
 - Claims zu CPS-2-/CPS-3-Entschlüsselung, Schlüssel-/Batteriezustand, vollständigen NAOMI-DMA-Pfaden und Neo-Geo-P-/M-/S-/C-/V-Regionen bleiben offen.
 - Ein Claim wird erst dann als hardwarebestätigt markiert, wenn die konkrete Revision und eine geeignete Gegenquelle dokumentiert sind.
 - Änderungen am gepinnten MAME-Commit erzeugen eine neue Evidence-Version; bestehende Claims werden nicht stillschweigend auf einen neuen Branchstand umgehängt.
+
+
+## 14. TOSEC als Archiv-, Identifikations- und Referenzquelle
+
+### 14.1 Zweck und Abgrenzung
+
+TOSEC (The Old School Emulation Center) wird als vorgesehene externe Datenquelle für die Identifikation und Katalogisierung historischer Spielsoftware, Firmware und zugehöriger Archivmaterialien berücksichtigt. TOSEC ergänzt MAME und technische Hardwarequellen, ersetzt diese aber nicht.
+
+Offizieller Projekt-Einstieg: https://www.tosecdev.org/the-project/project-goals/30-about-tosec/the-project
+
+TOSEC kann insbesondere genutzt werden für:
+- DAT-Kataloge und standardisierte Software-/Firmware-Bezeichnungen;
+- Abgleich von Dateinamen, Größen und Prüfsummen;
+- Erkennung bekannter Releases, Revisionen, Regionen und Sprachvarianten;
+- Hinweise auf BIOS-/Firmware-Abbilder und deren Katalogidentität;
+- Auffinden bzw. Einordnen dokumentierter Handbücher und historischer Unterlagen, soweit entsprechende Bestände verfügbar sind.
+
+TOSEC ist keine Garantie für Vollständigkeit, Authentizität oder technische Richtigkeit jedes Eintrags. Ein Katalogtreffer beweist weder die konkrete physische Boardrevision noch die Herkunft eines Dumps oder dessen Nutzungsrechte.
+
+### 14.2 Quellenrollen
+
+| Quelle | Verbindliche Rolle | Darf nicht allein daraus abgeleitet werden |
+|---|---|---|
+| MAME-Quellcode und Dokumentation | Dokumentation des emulierten Maschinen-, Geräte-, ROM- und Laufzeitmodells eines gepinnten Quellstands | Vollständige Übereinstimmung mit jeder realen Hardwarerevision |
+| TOSEC-DAT und TOSEC-Kataloge | Software-/Firmwareidentifikation, Varianten- und Archivmetadaten, Hashabgleich | Physische Boardbestückung, elektrische Eigenschaften, BIOS-Funktion oder Hardwaretiming |
+| Herstellerhandbücher, Datenblätter und offizielle technische Unterlagen | Primärbelege für spezifizierte Hardware- und Firmwareeigenschaften | Nicht dokumentierte Revisionen oder tatsächliches Verhalten außerhalb des Geltungsbereichs |
+| Unabhängige technische Analysen und Messungen | Gegenprüfung, Reverse Engineering und praktische Beobachtungen | Allgemeingültigkeit ohne dokumentierte Revision und reproduzierbare Methode |
+
+### 14.3 TOSEC-Datensatz und Provenienz
+
+Bei jeder verwendeten TOSEC-DAT-Datei oder jedem Katalogeintrag sind mindestens festzuhalten:
+- Quelle/Projekt und konkrete DAT-Datei;
+- DAT-Version bzw. Veröffentlichungsstand und Abrufdatum;
+- Plattform-/Systembezug;
+- kanonischer Eintrag und vollständiger TOSEC-Name;
+- im DAT angegebene Dateigröße und Prüfsummen (z. B. CRC32, MD5 oder SHA-1, sofern vorhanden);
+- lokal berechnete starke Prüfsumme, bevorzugt SHA-256;
+- Abgleichstatus und Abweichungen;
+- Zuordnung zu einem RHE-Plattformprofil nur mit dokumentierter Begründung;
+- Rechte-/Lizenzstatus separat vom Identifikationsstatus.
+
+DAT-Dateien sind versionierte externe Metadaten. Änderungen an DAT-Ständen dürfen bestehende Identifikationen nicht stillschweigend überschreiben; Abweichungen werden als neue Beobachtung protokolliert.
+
+### 14.4 Rechte, Inhalte und Betrieb
+
+- RHE darf TOSEC-DAT-Dateien und zulässige Metadatenquellen einlesen, sofern deren jeweilige Nutzungsbedingungen eingehalten werden.
+- Die Integration darf nicht voraussetzen, dass RHE ROMs, BIOS, Firmware oder geschützte Dokumente herunterlädt oder verteilt.
+- Ein Katalogeintrag oder Hash ist kein Nachweis einer Lizenz oder Erlaubnis zur Nutzung/Weitergabe.
+- Kommerzielle oder rechtlich ungeklärte Inhalte bleiben lokal und unterliegen den T3–T5-Regeln aus Abschnitt 5.
+- Automatischer Download, Upload oder Austausch von ROM-/BIOS-Inhalten ist keine Voraussetzung der TOSEC-Integration und muss, falls später erwogen, gesondert rechtlich und sicherheitstechnisch bewertet werden.
+- Netzwerkzugriff für DAT-Aktualisierung ist optional; die lokale Kernfunktion muss mit bereits importierten DAT-Dateien offline arbeiten können.
+
+### 14.5 Geplantes RHE-Modul
+
+Ein späteres Modul „Archiv- und Referenzdaten-Integration“ soll mindestens folgende Fähigkeiten spezifizieren:
+1. TOSEC-DAT-Dateien lokal importieren, versionieren und validieren;
+2. Archiveinträge anhand von Dateiname, Größe und verfügbaren Prüfsummen abgleichen;
+3. erkannte Varianten, Regionen, Revisionen und Dubletten darstellen;
+4. lokale Dateien unverändert prüfen und Ergebnisse als Metadaten speichern;
+5. TOSEC-Identitäten mit MAME-Set-/ROM-Metadaten und RHE-Plattformprofilen verknüpfen, ohne die Quellsemantik zu vermischen;
+6. Unsicherheiten und Konflikte anzeigen, statt automatische falsche Zuordnungen vorzunehmen;
+7. Quellenstand, DAT-Version und Hash jedes Prüfergebnisses nachvollziehbar protokollieren.
+
+### 14.6 Abnahmekriterien für die spätere Integration
+
+- Mindestens zwei versionierte DAT-Stände können getrennt importiert und verglichen werden.
+- Ein bekannter synthetischer oder rechtlich zulässiger Testdatensatz wird reproduzierbar erkannt.
+- Falsche Größe, falscher Hash, fehlende Datei und mehrdeutige Treffer werden korrekt unterschieden.
+- Ein TOSEC-Treffer wird nicht als Hardware- oder Lizenznachweis ausgegeben.
+- Ein TOSEC-DAT-Import verändert keine ROM-/Firmwaredatei.
+- Der Abgleich funktioniert offline mit lokal vorhandenen DAT-Dateien.
+- Jede Zuordnung ist auf DAT-Datei, Version, Eintrag und Prüfergebnis zurückführbar.
+
+### 14.7 Aktualitäts- und Verifikationshinweis
+
+TOSEC-Kataloge und DAT-Dateien können sich ändern. Bei jeder konkreten Nutzung ist der tatsächlich bezogene Stand zu dokumentieren; ein einmal recherchierter Projekt- oder Releasehinweis ist keine dauerhafte Aktualitätsgarantie. Vor Implementierungsfreigabe sind die aktuelle Verfügbarkeit, Dateiformate, Nutzungsbedingungen und Pflegeaktivität der benötigten DAT-Sammlungen erneut zu prüfen.

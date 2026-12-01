@@ -15,12 +15,12 @@ Dieses Repository enthält ausschließlich die **Planung und Spezifikation**. Di
 - Autonomer Entwicklungsagent als optionales Werkzeug für Bauen, Testen, Fehleranalyse und Dokumentation.
 
 ## Dokumentation
-- [Projektauftrag](00-projektauftrag.md)
-- [Umfang und Plattformabdeckung](01-umfang-und-plattformen.md)
-- [Funktionale Anforderungen](02-funktionale-anforderungen.md)
-- [Architekturkonzept](03-architekturkonzept.md)
-- [Roadmap](04-roadmap.md)
-- [Offene Entscheidungen](05-offene-entscheidungen.md)
+- [Projektauftrag](docs/00-projektauftrag.md)
+- [Umfang und Plattformabdeckung](docs/01-umfang-und-plattformen.md)
+- [Funktionale Anforderungen](docs/02-funktionale-anforderungen.md)
+- [Architekturkonzept](docs/03-architekturkonzept.md)
+- [Roadmap](docs/04-roadmap.md)
+- [Offene Entscheidungen](docs/05-offene-entscheidungen.md)
 - [Editoren und Werkzeugmodule](06-editoren-und-werkzeugmodule.md)
 - [MAME und Arcade-ROM-Verwaltung](07-mame-und-arcade-romverwaltung.md)
 - [KI und autonomer Entwicklungsagent](08-ki-und-entwicklungsagent.md)

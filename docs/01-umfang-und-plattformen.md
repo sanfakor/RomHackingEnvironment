@@ -1,40 +1,47 @@
 # Umfang und Plattformabdeckung
 
 ## Grundsatz
-Die RHE ist für alle relevanten Videospielkonsolen und Videospielautomaten konzipiert. Die Plattformliste ist ausdrücklich nicht abschließend. Neue Systeme müssen über Profile, Adapter oder Erweiterungen ergänzt werden können.
+Die RHE ist eine universelle ROM-Hacking-IDE. Ziel sind alle Videospielkonsolen, Handhelds, Retrocomputer und Arcade-Systeme. Die Plattformliste bleibt offen und erweiterbar; keine Hersteller- oder Systemfamilie ist grundsätzlich ausgeschlossen.
 
-## Konsolen
-Zu berücksichtigen sind frühe 8-Bit- und 16-Bit-Systeme, Handhelds, 32-Bit- und 64-Bit-Konsolen sowie Systeme mit proprietären CPUs, Grafik- und Audioarchitekturen. Ebenso sind unterschiedliche Medien zu berücksichtigen: Modul-ROMs, Flash-Speicher, Disketten, optische Datenträger und hybride Formate.
+## Konsolen und Handhelds
+Zu berücksichtigen sind 8-, 16-, 32- und 64-Bit-Systeme, Handhelds, modulbasierte Systeme, Flash-Speicher, Disketten, optische Medien und hybride Formate. Dazu zählen unter anderem Plattformen von Atari, Nintendo, Sega, Sony, Microsoft, NEC, SNK und weiteren Herstellern.
 
-Beispiele sind Systeme von Atari, Nintendo, Sega, Sony, Microsoft, NEC, SNK und weiteren Herstellern. Diese Aufzählung ist keine Einschränkung.
+## Retrocomputer
+Auch klassische Heimcomputer und computerbasierte Spielplattformen gehören zum Zielumfang. Dazu zählen unterschiedliche CPU-Familien, Speicherlayouts, Disketten- und Bandformate, Dateisysteme, ausführbare Formate und Peripherie.
 
 ## Arcade-Systeme
-Arcade-Systeme sind ein gleichwertiger Kernbereich und kein nachrangiger Sonderfall. Ausdrücklich einzuplanen sind unter anderem:
+Arcade-Systeme sind gleichwertiger Kernbereich. Ausdrücklich einzuplanen sind:
 - SNK Neo Geo / MVS / AES
 - Capcom CPS-1, CPS-2 und CPS-3
 - Sega-Systeme einschließlich NAOMI und verwandter Plattformen
 - Taito, Namco, Konami, Irem, Atari und weitere Arcade-Boards
 - Proprietäre Boards, Multi-CPU-Systeme, Sound-CPUs, DSPs und Spezialcontroller
 
-MAME ist als zentrale mögliche Integration für Emulation, Debugging und Laufzeitbeobachtung einzuplanen. Der tatsächliche Funktionsumfang ist pro System zu bewerten.
+MAME ist eine zentrale Integration für Arcade-Emulation, Debugging und ROM-Set-Verwaltung. Die konkrete Funktionsunterstützung wird je System dokumentiert.
 
-## Funktionsbereiche
-- ROM-/Abbildverwaltung, Format- und Headeranalyse, Prüfsummen
-- Binärvergleich und strukturierte Differenzanalyse
-- Disassembly, Codeanalyse, Symbole und Annotationen
-- Emulator- und Debugger-Anbindung, Traces und Laufzeitbeobachtung
-- Patch-Erstellung, Versionierung, Validierung und Export
-- Testfälle, Regressionstests und Vergleichsszenarien
-- KI-gestützte Recherche, Analyse, Aufgabenplanung und Dokumentation
-- Projektwissen, Plattformwissen und Sitzungsverwaltung
+## Medien und Formate
+- ROM-Cartridges und Speicherabbilder
+- Disketten-, Festplatten- und optische Datenträgerabbilder
+- Arcade-ROM-Sets und CHD-Medien
+- Container, Archive, komprimierte und verschlüsselte Formate
+- Dateisysteme und plattformspezifische Paketformate
+- Assets, Grafiken, Tilemaps, Texte, Audio und ausführbarer Code
 
 ## Unterstützungsstufen
 Jedes System erhält eine differenzierte Bewertung:
-1. Identifikation von System und Dateiformat
-2. Statische ROM-/Dateianalyse
-3. CPU- und Codeanalyse / Disassembly
-4. Emulator- und Debugger-Anbindung
-5. Automatisierte Tests und Vergleichsläufe
-6. Patch-Workflow
+1. Identifikation von Plattform, Revision und Dateiformat
+2. Import, Integritätsprüfung und statische Dateianalyse
+3. Editoren für unterstützte Daten- und Assettypen
+4. CPU-/Codeanalyse und Disassembly
+5. Emulator- und Debugger-Anbindung
+6. Patch-Erstellung und Validierung
+7. Automatisierte Tests und Vergleichsläufe
 
-Eine Plattform kann in einzelnen Stufen unterstützt werden, ohne dass alle Fähigkeiten verfügbar sind. Die Support-Matrix muss Nachweise und Einschränkungen enthalten.
+Eine Plattform kann stufenweise unterstützt werden. Die Matrix muss reale Fähigkeiten, benötigte externe Werkzeuge, Nachweise und Einschränkungen ausweisen.
+
+## Nicht-Ziele
+- Keine Beschränkung auf ein einzelnes Spiel oder eine einzelne Hardwaregeneration.
+- Keine Pflicht zur KI- oder Cloud-Nutzung.
+- Keine automatische Veränderung unbekannter Dateiformate.
+- Keine ungefragte Ausführung importierter Programme, Skripte oder Plugins.
+- Keine Verteilung urheberrechtlich geschützter ROM-Inhalte.

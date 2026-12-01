@@ -1,0 +1,75 @@
+# Anforderungsnachverfolgung
+
+## 1. Zweck
+
+Dieses Dokument verknüpft die funktionalen Anforderungen (FR) mit den Spezifikationsbereichen und den späteren Abnahmekriterien. Damit lässt sich erkennen, ob Anforderungen beschrieben und wie sie überprüft werden sollen.
+
+Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die Funktion implementiert oder abgenommen wurde.
+
+## 2. Dokumentkürzel
+
+| Kürzel | Dokument |
+|---|---|
+| D00 | Projektauftrag |
+| D01 | Umfang und Plattformen |
+| D02 | Funktionale Anforderungen |
+| D03 | Architekturkonzept |
+| D06 | Editoren und Werkzeugmodule |
+| D07 | MAME und Arcade-ROM-Verwaltung |
+| D08 | KI und autonomer Entwicklungsagent |
+| D09 | Sicherheit und Arbeitsweise |
+| D10 | Plugin-System |
+| D11 | Plattformmatrix |
+| D12 | Detaillierte Editor-Spezifikationen |
+| D13 | Prioritäten und Abhängigkeiten |
+| D14 | Abnahmekriterien |
+
+## 3. Funktionale Rückverfolgbarkeit
+
+| Anforderungs-ID | Themenbereich | Spezifikationsdokumente | Abnahmekriterien |
+|---|---|---|---|
+| FR-001–005 | Projekte, Sitzungen, Artefakte | D00, D02, D03, D09, D14 | AC-001, AC-004, AC-005 |
+| FR-010–014 | Import, Integrität, unbekannte Formate | D02, D09, D11, D12 | AC-002, AC-003, AC-006, AC-060, AC-061 |
+| FR-020 | Hex-/Binäreditor | D02, D06, D12, D13 | AC-010–017 |
+| FR-021 | Grafik-/Tile-Editor | D02, D06, D12, D13 | AC-020–022 |
+| FR-022 | Map-/Level-Editor | D02, D06, D12, D13 | AC-026 |
+| FR-023 | Texteditor | D02, D06, D12 | AC-023–025 |
+| FR-024 | Audio-Werkzeuge | D02, D06, D12 | AC-027–028 |
+| FR-025 | Code/Disassembly | D02, D03, D06, D11, D12 | AC-030–031 |
+| FR-026 | Kompression | D02, D06, D12 | AC-032–033 |
+| FR-027 | Dateisystem/Container | D02, D06, D12 | AC-034 |
+| FR-028 | Patch-Werkzeuge | D02, D06, D12 | AC-035–037 |
+| FR-029 | Asset/Script/Cheat/Memory | D02, D06, D08, D09, D10, D12 | AC-060, AC-062–064 |
+| FR-030–034 | Analyse, Adressen, Profile | D02, D03, D11, D12 | AC-010–016, AC-030–033, AC-050–052 |
+| FR-040–045 | Emulatoren und Debugging | D02, D03, D07, D11 | AC-047–048, AC-053–055 |
+| FR-050–056 | Arcade-ROM-Verwaltung | D02, D07, D11 | AC-040–046 |
+| FR-060–067 | Änderungen, Patches und Tests | D02, D06, D09, D12, D14 | AC-002, AC-004, AC-013–017, AC-035–037 |
+| FR-070–075 | Optionale KI und Agenten | D02, D08, D09 | AC-064–066 |
+| FR-080–084 | Erweiterbarkeit und Bedienung | D02, D03, D09, D10, D11 | AC-051–052, AC-062–064, AC-070–074 |
+
+## 4. Qualitäts- und Sicherheitsanforderungen
+
+Querschnittsanforderungen wie Originalschutz, Offline-Betrieb, Plattformübergreifbarkeit, Fehlerbehandlung und Plugin-Isolation sind zusätzlich in D09, D10 und D14 beschrieben. Sie gelten für alle betroffenen Module, auch wenn sie in der Tabelle nicht jeder einzelnen FR-Zeile wiederholt zugeordnet sind.
+
+## 5. Abdeckungsregeln
+
+- Jede neue FR erhält mindestens ein Spezifikationsdokument und mindestens ein überprüfbares Abnahmekriterium.
+- Jedes Editor-/Adaptermodul muss auf die FR verweisen, die es erfüllt.
+- Jedes Abnahmekriterium muss auf eine oder mehrere Anforderungen zurückführbar sein.
+- Änderungen an Anforderungen müssen betroffene Spezifikationen und Tests aktualisieren.
+- „Nicht anwendbar“ oder „nicht unterstützt“ ist zu begründen und darf nicht stillschweigend ausgelassen werden.
+- Die Matrix wird bei jeder größeren Planungsänderung geprüft.
+
+## 6. Statusmodell für die spätere Umsetzung
+
+Für die spätere Projektverfolgung sind getrennte Statuswerte vorgesehen:
+
+- **Nicht spezifiziert:** erforderliche Detailbeschreibung fehlt.
+- **Spezifiziert:** erwartetes Verhalten ist beschrieben.
+- **In Umsetzung:** Implementierung wurde ausdrücklich freigegeben und begonnen.
+- **Implementiert:** Funktion liegt vor, ist aber noch nicht vollständig abgenommen.
+- **Abgenommen:** zugehörige Kriterien sind mit Nachweis bestanden.
+- **Eingeschränkt:** nur dokumentierter Teilumfang ist abgenommen.
+- **Zurückgestellt:** Umsetzung wurde bewusst vertagt.
+
+Der aktuelle Stand dieses Repositorys ist Planungsarbeit. Die Statuswerte „In Umsetzung“, „Implementiert“ und „Abgenommen“ dürfen nicht allein aufgrund vorhandener Spezifikationsdokumente gesetzt werden.

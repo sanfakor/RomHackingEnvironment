@@ -2,6 +2,8 @@
 
 ## 1. Zweck und Verbindlichkeit
 
+Die modulübergreifenden Eingabe-/Ausgabe-, Capability-, Fehler- und Invariantenverträge sind in [D28 – Modulweise Daten- und Schnittstellenverträge](28-modulweise-daten-und-schnittstellenvertraege.md) zusammengeführt. Dieses Dokument bleibt die fachliche Editor- und Workflow-Spezifikation; D28 ergänzt die verbindlichen Modulgrenzen.
+
 Dieses Dokument konkretisiert die funktionalen Verträge der Editorgruppen. Es beschreibt erwartete Datenmodelle, Arbeitsabläufe, Validierung, Adressbezug und Qualitätsanforderungen. Es ist eine Produktspezifikation, keine technische Implementierungsanweisung und kein Nachweis bereits vorhandener Funktionen.
 
 Ein Editor darf nur Daten verändern, deren Struktur und Grenzen durch ein Plattformprofil oder einen Formatadapter ausreichend beschrieben sind. Unbekannte Daten bleiben lesbar/analysierbar, soweit möglich, aber schreibgeschützt.
@@ -257,3 +259,23 @@ Ein Editor gilt für eine konkrete Plattform-/Formatkombination erst als abnahme
 6. Exportvalidierung und Prüfsummen dokumentiert sind;
 7. bei verlustfreiem Format ein Round-trip-Test bestanden ist;
 8. die Fähigkeitsstufe in der Plattformmatrix dem Teststand entspricht.
+
+
+## 15. Verbindliche Modulverträge
+
+Für die Modulgrenzen gelten ergänzend die Verträge in D28:
+- Projekt-/Artefaktverwaltung: D28 §3.1
+- Hex-/Binäreditor: §3.2
+- Grafik-/Tile-/Sprite-/Paletteneditor: §3.3
+- Map-/Level-/Szeneneditor: §3.4
+- Text-/Übersetzungseditor: §3.5
+- Audioeditor: §3.6
+- Code-/Disassembly-/Analysemodul: §3.7
+- Kompressionsadapter: §3.8
+- Dateisystem-/Containereditor: §3.9
+- Patch-Studio: §3.10
+- Asset-/Script-/Cheat-/Memory-Werkzeuge: §3.11
+- Emulator-/Debuggeradapter: §3.12
+- Pluginmanager: §3.13
+
+Ein Modul ist erst vollständig spezifiziert, wenn sowohl sein fachlicher Workflow in diesem Dokument als auch sein Modulvertrag in D28 und die zugehörigen Plattform-/Formatprofile dokumentiert sind.

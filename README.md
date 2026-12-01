@@ -15,6 +15,19 @@ Dieses Repository enthält ausschließlich die **Planung und Spezifikation**. Di
 - Modulare Erweiterungen mit begrenzten Berechtigungen.
 - Autonomer Entwicklungsagent als optionales Werkzeug für Bauen, Testen, Fehleranalyse und Dokumentation.
 
+
+## AI Development
+
+RHE is being planned and documented with substantial assistance from AI. AI contributions are recorded transparently; this does not imply that the application has already been implemented.
+
+| Agent / System | Model | Role and contribution |
+|---|---|---|
+| ChatGPT | OpenAI GPT-6 | Primary AI planning and documentation assistance: requirements analysis, architecture and module specifications, platform/hardware research, acceptance criteria, traceability, repository documentation updates and review support. |
+
+**Human oversight:** The project owner provides product direction, requirements and priorities; reviews architectural choices and research conclusions; validates decisions; and retains approval authority over implementation, security-sensitive changes, licensing, releases and scope changes.
+
+**Development status:** The current repository work is specification/planning only. No application implementation is claimed. The AI contribution record will be updated when additional agents or models take on identifiable tasks. Model names describe the model used for the recorded work, not an endorsement or guarantee of correctness; technical claims remain subject to source verification and human review.
+
 ## Dokumentation
 
 | Dokument | Inhalt |

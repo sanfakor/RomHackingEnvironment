@@ -151,3 +151,12 @@ Jeder Testfall muss Eingabedaten, Vorbedingungen, Schritte, erwartetes Ergebnis,
 | AC-103 | Testdatenherkunft | Jeder Testdatensatz besitzt Datenklasse, SHA-256, Herkunft, Rechtehinweis, Plattform-/Formatbezug und Speicherortpolicy; unklare Rechte verhindern Veröffentlichung. |
 | AC-104 | Parser-Robustheit | Positiv-, Negativ-, Grenz-, Trunkierungs-, Überlauf- und Mehrdeutigkeitstests sowie geeignete Fuzz-/Property-Tests sind für Parserrisiken dokumentiert. |
 | AC-105 | Quellstand-Pinning | Kritische Quellcode-/Werkzeugreferenzen sind mit Release-/Commit-/Versionskennung gepinnt; bewegliche Branches gelten nicht als abschließender Beleg. |
+
+
+## 13. MAME-Quellcode- und komplexe Hardwareabnahme
+
+| ID | Kriterium | Abnahmebedingung |
+|---|---|---|
+| AC-106 | MAME-Treiber-Provenienz | Jede aus MAME abgeleitete Plattform-/Set-/Adress-/ROM-Regionsaussage referenziert Treiberpfad, Release/Commit, Symbol/Fundstelle und Geltungsbereich; Emulationsannahmen werden nicht als ungeprüfte Hardwarefakten ausgegeben. |
+| AC-107 | Multi-CPU-/Buskontext | Profile mit mehreren CPUs, Geräten oder Bussen können Register, Speicher, DMA und Debugbeobachtungen eindeutig Instanz und Adressraum zuordnen; Aliase und Mehrdeutigkeiten werden explizit dargestellt. |
+| AC-108 | ROM-Regionsrekonstruktion | ROM-Regionen mit Interleave, Continue, Reload, Swap oder sonstigen Ladeoperationen lassen sich deterministisch rekonstruieren und gegen definierte synthetische Fixtures prüfen. |

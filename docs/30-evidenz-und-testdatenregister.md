@@ -151,3 +151,37 @@ Die folgenden Quellen sind Startpunkte, keine vollständigen oder dauerhaft gepi
 - MAME Sega Saturn driver: https://github.com/mamedev/mame/blob/master/src/mame/sega/saturn.cpp
 
 Für die nächste Recherche sind die Quellenstände zu pinnen und weitere belastbare Dokumentation für SNES, PC Engine, C64, Neo Geo und NAOMI aufzunehmen.
+
+
+## 13. Gepinnte MAME-Evidenz – Snapshot 2026-12-01
+
+### 13.1 Gemeinsamer Quellstand
+
+| Evidence-ID | Quelle | Version / Commit | Evidenzklasse | Geltungsbereich |
+|---|---|---|---|---|
+| E-MAME-20261201 | `mamedev/mame`, Commit `415a979d03e3f08b6af54af5203746f5d0385538` | Entwicklungszweig-Snapshot vom 2026-12-01; kein offizieller Release | E1 für das dokumentierte MAME-Verhalten; nicht alleiniger Hardwarebeleg | Ausschließlich die jeweils referenzierten Dateien/Symbole dieses Commits |
+
+Die Commit-ID und Dateifundstellen sind in D32 vollständig verlinkt. Die nachfolgenden Aussagen beschreiben ausschließlich, was der MAME-Quellstand modelliert. Sie behaupten nicht, dass die emulierte Semantik jede reale Boardrevision vollständig oder fehlerfrei abbildet.
+
+### 13.2 Einzelne Claims
+
+| Claim-ID | Atomare Aussage | Fundstelle | Status / Grenze |
+|---|---|---|---|
+| CLM-MAME-CPS2-001 | Der CPS-2-Treiber bindet für die Haupt-CPU eine Programm-Adressmap und eine separate Opcode-Adressmap ein. | `src/mame/capcom/cps2.cpp`, `cps2`, Zeilen 1737–1744; Blob `c17ef59b2cd12dcc86d3daa1070981ce6970182d` | Für diesen MAME-Commit geprüft; reale Hardware-/Keydetails separat zu belegen |
+| CLM-MAME-CPS3-001 | Der CPS-3-Treiber definiert getrennte SIMM-Konfigurationsvarianten und bindet Programm- und Opcode-Maps an die Haupt-CPU. | `src/mame/capcom/cps3.cpp`, Zeilen 2431–2477; Blob `158bdb3687478be485716da5c96df72a1cb76f07` | Für diesen MAME-Commit geprüft; tatsächliche SIMM-Bestückung revisionsbezogen |
+| CLM-MAME-CPS3-002 | Das MAME-Set `redearth` definiert eine CD-ROM-Diskregion zusätzlich zu einer BIOS-ROM-Region. | `src/mame/capcom/cps3.cpp`, Zeilen 2581–2586; Blob `158bdb3687478be485716da5c96df72a1cb76f07` | Gilt für dieses Set im gepinnten Treiber; keine Aussage über alle CPS-3-Spiele |
+| CLM-MAME-NAOMI-001 | Der NAOMI-Haupttreiber besitzt eine eigene Adressmap und separate Maschinenkonfigurationen für NAOMI-, GD-ROM- und mehrere ROM-Boardvarianten. | `src/mame/sega/naomi.cpp`, Zeilen 1291, 3026–3109; Blob `3a047a11d84ab5258458ee1ee42a62d7f64f3c4f` | Für diesen MAME-Commit geprüft; Boardidentität und Hardwarerevision müssen zusätzlich festgelegt werden |
+| CLM-MAME-NAOMI-002 | Das GD-ROM-Board besitzt separate SH-4-, I/O- und PCI-Adressmaps; der Treiber führt außerdem DIMM-/BIOS-/EEPROM-Regionen. | `src/mame/sega/naomigd.cpp`, Zeilen 523–549 und 1124–1174; Blob `5ba9d45a81232936622da2ff5a99fd91b1c42d74` | Für diesen MAME-Commit geprüft; nicht als vollständiger physischer Schaltplan interpretieren |
+| CLM-MAME-SATURN-001 | Die Saturn-SCU implementiert eigene DMA-Maps und eine separate Registermap. | `src/mame/sega/saturn_scu.cpp`, Zeilen 70–206; Blob `78d3c3faa941400a97e26498b5cefae99ef234b2` | Für diesen MAME-Commit geprüft; Timing-/Bussemantik benötigt Hardwaregegenprüfung |
+| CLM-MAME-SATURN-002 | Der Saturn-Treiber dokumentiert offene Emulationspunkte, unter anderem zu VDP-/Timing-/Interruptverhalten. | `src/mame/sega/saturn.cpp`, Kopfbereich Zeilen 8–100; Blob `c558528d62ab91b7647fc056e0cd45e4998b0455` | TODO-Kommentare sind Hinweise auf Grenzen, keine vollständige Liste aller Fehler |
+| CLM-MAME-NEOGEO-001 | Der Neo-Geo-Treiber unterscheidet MVS-/Arcade- und AES-Adressmaps sowie separate Audio-Adressmaps. | `src/mame/snk/neogeo.cpp`, Zeilen 1709–1795; Blob `72a8f9ee45159baae46d553fb24993f3489e0ab8` | Für diesen MAME-Commit geprüft; konkrete PCB-/BIOSrevisionen separat |
+| CLM-MAME-NEOGEO-002 | Der Neo-Geo-Treiber definiert mehrere MVS-Maschinen-/Boardkonfigurationen. | `src/mame/snk/neogeo.cpp`, Zeilen 1986–2110; Blob `72a8f9ee45159baae46d553fb24993f3489e0ab8` | Für diesen MAME-Commit geprüft; nicht alle realen Boardrevisionen daraus ableiten |
+| CLM-MAME-NEOPCB-001 | Der Neo-Geo-PCB-Treiber definiert getrennte ROM-Regionen unter anderem für Main-CPU, BIOS, Audio und Grafik. | `src/mame/snk/neopcb.cpp`, Zeilen 129–158; Blob `8e5bc7a9dc1dd374083bdef0e53705cde479aa9e` | Gilt für die referenzierten PCB-Sets; keine universelle Neo-Geo-Regiondefinition |
+
+### 13.3 Claim-Regeln und Folgearbeit
+
+- Diese Claims sind bewusst eng auf MAME-Verhalten begrenzt und erhalten keine weitergehende Hardwaregeltung ohne Gegenquelle.
+- Für jeden Claim sind in der nächsten Recherchephase unabhängige Hardwarequellen, betroffene Referenzrevisionen und synthetische Tests zu ergänzen.
+- Claims zu CPS-2-/CPS-3-Entschlüsselung, Schlüssel-/Batteriezustand, vollständigen NAOMI-DMA-Pfaden und Neo-Geo-P-/M-/S-/C-/V-Regionen bleiben offen.
+- Ein Claim wird erst dann als hardwarebestätigt markiert, wenn die konkrete Revision und eine geeignete Gegenquelle dokumentiert sind.
+- Änderungen am gepinnten MAME-Commit erzeugen eine neue Evidence-Version; bestehende Claims werden nicht stillschweigend auf einen neuen Branchstand umgehängt.

@@ -39,6 +39,7 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 
 | D29 | Format- und Kompressionskatalog |
 | D30 | Evidenz- und Testdatenregister |
+| D31 | Vertiefte Referenzfälle und MAME-Quellcodeauswertung |
 
 ## 3. Funktionale Rückverfolgbarkeit
 
@@ -57,8 +58,8 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 | FR-028 | Patch-Werkzeuge | D02, D06, D12, D23, D28, D29 | AC-035–037, AC-099, AC-101 |
 | FR-029 | Asset/Script/Cheat/Memory | D02, D06, D08, D09, D10, D12 | AC-060, AC-062–064 |
 | FR-030–034 | Analyse, Adressen, Profile | D02, D03, D11, D12, D17, D18, D21, D22, D23, D27, D28 | AC-010–016, AC-030–033, AC-050–052, AC-082–087 |
-| FR-040–045 | Emulatoren und Debugging | D02, D03, D07, D11, D19, D26, D27, D28 | AC-047–048, AC-053–055 |
-| FR-050–056 | Arcade-ROM-Verwaltung | D02, D07, D11, D22, D27, D28 | AC-040–046 |
+| FR-040–045 | Emulatoren und Debugging | D02, D03, D07, D11, D19, D26, D27, D28, D31 | AC-047–048, AC-053–055, AC-106–107 |
+| FR-050–056 | Arcade-ROM-Verwaltung | D02, D07, D11, D22, D27, D28, D31 | AC-040–046, AC-106, AC-108 |
 | FR-060–067 | Änderungen, Patches und Tests | D02, D06, D09, D12, D14, D23, D25 | AC-002, AC-004, AC-013–017, AC-035–037, AC-085–087, AC-091–094 |
 | FR-070–075 | Optionale KI und Agenten | D02, D08, D09, D16, D20, D24 | AC-064–066, AC-088–090 |
 | FR-080–084 | Erweiterbarkeit und Bedienung | D02, D03, D09, D10, D11 | AC-051–052, AC-062–064, AC-070–074 |

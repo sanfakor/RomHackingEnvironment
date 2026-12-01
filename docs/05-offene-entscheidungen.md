@@ -100,3 +100,18 @@ Die Format- und Testdatenstrategie ist jetzt als verbindliche Spezifikation besc
 7. ADRs für Lizenz, Persistenz/Projektformat, Plugin-Isolation, Toolchain und Qt-Deployment vorbereiten.
 
 D29/D30 beschreiben die Regeln und Nachweispflichten; sie behaupten nicht, dass die genannten Formate bereits implementiert oder vollständig erforscht sind.
+
+
+## Vertiefung nach D31 – Plattformprofile und MAME-Auswertung
+
+D31 ergänzt konkrete technische Konsequenzen für SNES-Mapping, Saturn-Multi-Bus/Multi-CPU, CPS-3-Security-/SIMM-/CD-Kette, CPS-2-Artefaktansichten, Neo-Geo-CPU-/ROM-Regionen und NAOMI-Medienvarianten.
+
+Noch nicht als abgeschlossen gelten:
+1. Die zehn Referenzfälle benötigen konkrete, revisionsgenaue Modell-/Board- und Regionsidentitäten.
+2. Alle MAME-Treiber müssen auf konkrete Commits/Releases gepinnt und die relevanten Adressmaps, Maschinenkonfigurationen, ROM-/Diskregionen und Init-Pfade mit genauen Fundstellen erfasst werden.
+3. Für NAOMI ist der konkrete aktuelle Treiberpfad im MAME-Quellbaum noch zu identifizieren; historische Forks dienen nur als Recherchehinweis.
+4. Offizielle oder starke Hardwareunterlagen müssen die MAME-Annahmen für Busse, DMA, Timing, Schutz und physische Bestückung gegenprüfen.
+5. Die in D31 beschriebenen Erweiterungen müssen in D23/D28 umgesetzt und mit synthetischen Testvektoren hinterlegt werden.
+6. AC-106 bis AC-108 sind in spätere Verifikations- und Testplanung aufzunehmen.
+
+D31 ist eine vertiefte Spezifikation auf Basis sichtbarer Recherchequellen, aber noch kein vollständiges Claim-Register mit gepinnten Commits und exakten Codefundstellen.

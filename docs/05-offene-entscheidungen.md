@@ -40,6 +40,30 @@ Die Editorgruppen, gemeinsamen Editorverträge, Plattformprofilfelder, Fähigkei
 
 Grundlegende Architektur- und Technologieentscheidungen werden als ADR dokumentiert. Ein ADR enthält Kontext, Alternativen, Kriterien, Entscheidung, Begründung, Konsequenzen und Status.
 
+## Durch die Dokumente 21–26 konkretisierte Bereiche
+
+- Grafik-, Audio-, Speicher- und Busprofile einschließlich dynamischer Mappingzustände: Dokument 21.
+- Konkreter Referenzkatalog für Konsolen, Handhelds, Retrocomputer und Arcade-Boards: Dokument 22.
+- Gemeinsame Domänenobjekte, Artefaktidentität, ChangeSets, Fähigkeiten, Fehler- und Modulverträge: Dokument 23.
+- Persistente Agentenzustände, Checkpoints, Modellwechsel, Recovery und sichere Unterbrechung: Dokument 24.
+- Buildmatrix, Testpyramide, Testdatenrechte, Sicherheits-/Performanceprüfungen und Releasevoraussetzungen: Dokument 25.
+- Dokumentationsbasierte Werkzeugbewertung von MAME, Ghidra, RetroArch/libretro und BizHawk: Dokument 26.
+
+## Noch nicht abschließend entschieden
+
+| Thema | Nächster erforderlicher Schritt |
+|---|---|
+| Open-Source-Lizenz | Lizenzvergleich mit Qt- und geplanten Abhängigkeiten; Entscheidung als ADR |
+| Persistenz | Dateibasiertes Projektformat vs. Datenbank/Hybrid anhand Offline-, Migrations-, Backup- und Teamwork-Anforderungen bewerten |
+| Plugin-Isolation | In-Process, separater Prozess oder Hybrid anhand Sicherheit, Performance und API-Stabilität bewerten |
+| Qt-/Compiler-Mindestversionen | Kompatibilitäts- und Supportmatrix für alle Zielbetriebssysteme festlegen |
+| Referenzprofile | Exakte Revisionen, Quellen und legale Testdaten für die zehn Referenzfälle bestimmen |
+| Emulatorpriorisierung | Konkrete Emulatorversionen und Capability-Tests je Referenzprofil auswählen |
+| MAME-Transport | Lua, Debuggerkonsole, externe Kommunikation und mögliche Kombinationen praktisch gegen Zielversionen prüfen |
+| KI-/Agentenadapter | Modellneutrale Tool- und Kontextschnittstelle sowie lokale Laufzeitoptionen auswählen |
+| Projektdateiformat | Versionierung, Migration, Backup, Recovery und Portabilität in ADR konkretisieren |
+| Internationalisierung | UI-Sprachen, Dokumentationssprache und Übersetzungsworkflow verbindlich festlegen |
+
 ## Nächste Planungsaufgaben
 
 1. Spezifikationen gegen alle ursprünglichen Anforderungen prüfen.

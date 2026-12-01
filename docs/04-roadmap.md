@@ -12,7 +12,11 @@ Die Roadmap beschreibt die Planungs- und spätere Umsetzungsreihenfolge. Die akt
 
 ## Phase 1 – Plattform- und Werkzeuganalyse
 - Plattformmatrix für Konsolen, Handhelds, Retrocomputer und Arcade aufbauen
-- Referenzkatalog konkreter Konsolen-, Handheld-, Computer- und Arcadefamilien pflegen (Dokument 22)\n- CPU-, Grafik-, Audio-, Speicher- und Busprofile definieren (Dokumente 18 und 21)\n- Emulatoren und Debugger nach Plattformfamilien erfassen und capability-basiert bewerten (Dokument 26)
+- Referenzkatalog konkreter Konsolen-, Handheld-, Computer- und Arcadefamilien pflegen (Dokument 22)
+- CPU-, Grafik-, Audio-, Speicher- und Busprofile definieren (Dokumente 18 und 21)
+- Zehn konkrete Referenzplattformen technisch spezifizieren (Dokument 27)
+- Werkzeug- und Editorgruppen auf gemeinsame Modulverträge abbilden (Dokument 28)
+- Emulatoren und Debugger nach Plattformfamilien erfassen und capability-basiert bewerten (Dokument 26)
 - MAME-Metadaten, Set-Beziehungen, BIOS, CHD und Set-Modi analysieren
 - Editor- und Formatwerkzeuge vergleichen
 - Lizenz-, Sicherheits- und Offline-Betrieb prüfen
@@ -25,7 +29,10 @@ Die Roadmap beschreibt die Planungs- und spätere Umsetzungsreihenfolge. Die akt
 - Plugin- und Adapterverträge entwerfen
 - Sicherheits- und Berechtigungsmodell festlegen
 - KI-Option und separaten Entwicklungsagenten spezifizieren
-- Gemeinsame Domänenobjekte, Modulverträge und Schema-Versionierung definieren (Dokument 23)\n- Checkpoint-, Aufgaben- und Wiederherstellungsmodell des Entwicklungsagenten festlegen (Dokument 24)\n- Build-, Test-, Referenzdaten- und Releaseanforderungen festlegen (Dokument 25)\n- Anforderungen, Spezifikationen und Abnahmekriterien vollständig rückverfolgen
+- Gemeinsame Domänenobjekte, Modulverträge und Schema-Versionierung definieren (Dokumente 23 und 28)
+- Checkpoint-, Aufgaben- und Wiederherstellungsmodell des Entwicklungsagenten festlegen (Dokument 24)
+- Build-, Test-, Referenzdaten- und Releaseanforderungen festlegen (Dokument 25)
+- Anforderungen, Spezifikationen und Abnahmekriterien vollständig rückverfolgen
 
 **Ergebnis:** vollständige technische Spezifikation und ADRs.
 

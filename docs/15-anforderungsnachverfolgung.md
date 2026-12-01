@@ -37,7 +37,10 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 | D27 | Technische Referenzprofile |
 | D28 | Modulweise Daten- und Schnittstellenverträge |
 
-| D29 | Format- und Kompressionskatalog |\n| D30 | Evidenz- und Testdatenregister |\n\n## 3. Funktionale Rückverfolgbarkeit
+| D29 | Format- und Kompressionskatalog |
+| D30 | Evidenz- und Testdatenregister |
+
+## 3. Funktionale Rückverfolgbarkeit
 
 | Anforderungs-ID | Themenbereich | Spezifikationsdokumente | Abnahmekriterien |
 |---|---|---|---|
@@ -62,7 +65,8 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 
 | Querschnitt | Hardware-/Speicherarchitektur | D03, D18, D21, D22, D23, D27 | AC-080–084, AC-095–096 |
 | Querschnitt | Modellunabhängiger Entwicklungsagent | D16, D20, D24, D25 | AC-088–094 |
-| Querschnitt | Modulweise Daten-/Schnittstellenverträge | D23, D28, D29 | AC-085–087, AC-097–101 |\n| Querschnitt | Evidenz, Testdaten und Quellenpflege | D25, D27, D29, D30 | AC-092, AC-096, AC-102–105 |
+| Querschnitt | Modulweise Daten-/Schnittstellenverträge | D23, D28, D29 | AC-085–087, AC-097–101 |
+| Querschnitt | Evidenz, Testdaten und Quellenpflege | D25, D27, D29, D30 | AC-092, AC-096, AC-102–105 |
 
 ## 4. Qualitäts- und Sicherheitsanforderungen
 

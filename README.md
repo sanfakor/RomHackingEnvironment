@@ -48,6 +48,8 @@ Dieses Repository enthält ausschließlich die **Planung und Spezifikation**. Di
 | [Werkzeugbewertung](docs/26-emulator-und-reverse-engineering-werkzeugbewertung.md) | Dokumentationsbasierte Bewertung von Emulatoren und RE-Werkzeugen |
 | [Technische Referenzprofile](docs/27-technische-referenzprofile.md) | Zehn konkrete Plattformfälle mit Hardware-, Speicher- und Testprofilen |
 | [Modulweise Daten- und Schnittstellenverträge](docs/28-modulweise-daten-und-schnittstellenvertraege.md) | Eingaben, Ausgaben, Fähigkeiten und Invarianten jedes Werkzeugmoduls |
+| [Format- und Kompressionskatalog](docs/29-format-und-kompressionskatalog.md) | Formatfamilien, Prioritäten und Adapteranforderungen |
+| [Evidenz- und Testdatenregister](docs/30-evidenz-und-testdatenregister.md) | Quellenqualität, Claims, Testdatenrechte und Testnachweise |
 
 ## Planungsstatus
 

@@ -118,3 +118,18 @@ Noch nicht als abgeschlossen gelten:
 9. Relevante Einzelbehauptungen in D30 als Claims mit exakter Fundstelle, Geltungsbereich und Evidenzstatus erfassen; AC-106 bis AC-109 in die spätere Verifikation übernehmen.
 
 D32 ist eine commit-gepinnte Quellenlandkarte und erste Treiberauswertung, kein vollständiges Claim-Register und keine vollständige Hardwareverifikation.
+
+
+## Machbarkeitstest des autonomen Planungsmodells
+
+D34 definiert einen reproduzierbaren Test, mit dem ein einzelnes Modell die vorhandene Planung ohne Chatverlauf prüfen und vervollständigen soll. Der Test trennt einen einzelnen Kontextlauf von einer persistenten mehrstufigen Bearbeitung. Er bleibt strikt auf Planung und Dokumentation beschränkt; eine Implementierung ist nicht Teil des Tests.
+
+Nächste Schritte vor der Ausführung:
+
+1. Repository-Commit als unveränderlichen Eingabestand festlegen.
+2. Modell und verfügbare Modellversion bestimmen.
+3. Lauf A (ein Kontextlauf) oder Lauf B (persistente Bearbeitung) auswählen; für einen vollständigen Vergleich beide getrennt ausführen.
+4. Zeit-/Tokenbudget, Toolrechte, Netzwerkzugriff und Dokumentations-Schreibrechte festlegen.
+5. Testlauf protokollieren und Ergebnisse unabhängig nach D34 bewerten.
+
+**Status:** Testverfahren spezifiziert, noch nicht ausgeführt. Es liegt kein Testergebnis vor.

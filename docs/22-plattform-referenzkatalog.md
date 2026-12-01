@@ -38,6 +38,8 @@ Weitere Kandidaten: Data East, Jaleco, Toaplan, Psikyo, Cave, Raizing, Tecmo, Ka
 ## 6. Referenzprofile für erste Spezifikationsserie
 Mindestens: (1) 8-Bit-Cartridge mit Mapper; (2) 16-Bit-Konsole mit mehreren Grafiklayern; (3) Handheld mit Mapper und batteriegepuffertem Speicher; (4) 8-Bit-Computer mit ROM/RAM-Fenstern und Diskette; (5) Multi-CPU-System mit Custom-Chips; (6) CD-System mit Dateisystem/Tracks; (7) Neo Geo MVS; (8) CPS-2; (9) CPS-3; (10) Sega NAOMI. Exakte Revisionen und rechtlich nutzbare Testdaten werden separat festgelegt.
 
+Die konkreten zehn Referenzfälle werden in [D27 – Technische Referenzprofile](27-technische-referenzprofile.md) beschrieben. Die dort aufgeführten Testfälle sind Spezifikationsanforderungen; sie behaupten keine bereits vorhandenen Test-ROMs oder Implementierungen.
+
 ## 7. Abdeckungsstatus
 Jeder Eintrag führt kanonische ID, Aliase, Hersteller, Familie, Modell, Revision, Region, Komponenten, Medien, Beziehungen, Quellen, Testdaten, offene Fragen und Status je Werkzeugmodul: nicht untersucht, untersucht, spezifiziert, implementiert, getestet, eingeschränkt oder nicht unterstützt.
 

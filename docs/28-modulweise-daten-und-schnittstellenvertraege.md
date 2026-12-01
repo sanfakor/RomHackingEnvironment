@@ -147,3 +147,16 @@ Jede konkrete Capability erhält eine Schema-Version, Vorbedingungen, Input-/Out
 
 ## 7. Abnahme
 Für jedes Modul sind Vertragstests für gültige, ungültige, mehrdeutige, veraltete, nicht unterstützte und abgebrochene Operationen erforderlich. Alle Moduloperationen müssen Provenienz, Rechte und betroffene Bereiche ausweisen. Module müssen unabhängig versionierbar sein und mit kompatiblen Schema-/API-Versionen arbeiten.
+
+
+## 8. Ergänzende Verträge für komplexe Hardwareprofile (D31)
+
+- Jede CPU-/DSP-/Sound-CPU-Instanz erhält eine stabile Device-/CPU-ID und einen eigenen Register-/Laufzeitkontext.
+- AddressSpace ist stets an eine CPU-/Geräteinstanz und einen Bus-/Adressraumtyp gebunden. Ein nackter numerischer Offset ist kein vollständiger Adressbezug.
+- AddressMapping muss bei zustandsabhängigem Banking den Mappingzustand oder die dafür relevanten Registerwerte referenzieren. Rückabbildungen dürfen mehrere mögliche Ergebnisse liefern.
+- Bus-Aliase, Cache-through-/uncached-Sichten und physische Speicheridentität müssen getrennt repräsentierbar sein.
+- DMA-Operationen benötigen Kanal, Quelle, Ziel, Länge, Trigger, Transferstatus und Zeitbezug. Ein DMA-Transfer darf nicht als gewöhnlicher CPU-Schreibzugriff verschleiert werden.
+- ROM-Regions-Import muss Ladeoperationen (Interleave, Continue, Reload, Byte-/Word-Swap, Endianness) als reproduzierbare Transformationsschritte erhalten.
+- Security-/Opcode-/Datenansichten sind getrennte DerivedArtifacts; Quell-ROMs bleiben unverändert und die Transformationskette wird protokolliert.
+- Multi-Media-Systeme (CD, GD-ROM, SIMM/Flash) müssen Medien, BIOS, Flash-/SIMM-Inhalt und persistenten Security-/EEPROM-Zustand getrennt identifizieren.
+- Ein Emulatoradapter muss melden, welche CPU-/Device-Instanzen tatsächlich debugbar sind; fehlende Multi-CPU-Unterstützung darf nicht durch eine künstliche Ein-CPU-Sicht kaschiert werden.

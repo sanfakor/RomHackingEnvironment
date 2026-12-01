@@ -39,7 +39,7 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 
 | D29 | Format- und Kompressionskatalog |
 | D30 | Evidenz- und Testdatenregister |
-| D31 | Vertiefte Referenzfälle und MAME-Quellcodeauswertung |\n| D32 | Gepinnte MAME-Quelllandkarte |
+| D31 | Vertiefte Referenzfälle und MAME-Quellcodeauswertung |\n| D32 | Gepinnte MAME-Quelllandkarte |\n| D33 | Plattformprofile und Referenzkonfigurationen |
 
 ## 3. Funktionale Rückverfolgbarkeit
 
@@ -67,9 +67,9 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 | Querschnitt | Hardware-/Speicherarchitektur | D03, D18, D21, D22, D23, D27 | AC-080–084, AC-095–096 |
 | Querschnitt | Modellunabhängiger Entwicklungsagent | D16, D20, D24, D25 | AC-088–094 |
 | Querschnitt | Modulweise Daten-/Schnittstellenverträge | D23, D28, D29 | AC-085–087, AC-097–101 |
-| Querschnitt | Evidenz, Testdaten und Quellenpflege | D25, D27, D29, D30, D31, D32 | AC-092, AC-096, AC-102–106, AC-109 |
+| Querschnitt | Evidenz, Testdaten und Quellenpflege | D25, D27, D29, D30, D31, D32, D33 | AC-092, AC-096, AC-102–106, AC-109, AC-110–114 |
 
-## 4. Qualitäts- und Sicherheitsanforderungen
+| Querschnitt | Plattformreferenzprofile und Archividentifikation | D17, D22, D30, D33 | AC-095–096, AC-102–105, AC-110–114 |\n\n## 4. Qualitäts- und Sicherheitsanforderungen
 
 Querschnittsanforderungen wie Originalschutz, Offline-Betrieb, Plattformübergreifbarkeit, Fehlerbehandlung und Plugin-Isolation sind zusätzlich in D09, D10 und D14 beschrieben. Sie gelten für alle betroffenen Module, auch wenn sie in der Tabelle nicht jeder einzelnen FR-Zeile wiederholt zugeordnet sind.
 

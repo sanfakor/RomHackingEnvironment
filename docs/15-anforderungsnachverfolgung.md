@@ -60,9 +60,9 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 | FR-070–075 | Optionale KI und Agenten | D02, D08, D09, D16, D20, D24 | AC-064–066, AC-088–090 |
 | FR-080–084 | Erweiterbarkeit und Bedienung | D02, D03, D09, D10, D11 | AC-051–052, AC-062–064, AC-070–074 |
 
-| Querschnitt | Hardware-/Speicherarchitektur | D03, D18, D21, D22, D23, D27 | AC-080–087 |
+| Querschnitt | Hardware-/Speicherarchitektur | D03, D18, D21, D22, D23, D27 | AC-080–084, AC-095–096 |
 | Querschnitt | Modellunabhängiger Entwicklungsagent | D16, D20, D24, D25 | AC-088–094 |
-| Querschnitt | Modulweise Daten-/Schnittstellenverträge | D23, D28 | AC-085–087 |
+| Querschnitt | Modulweise Daten-/Schnittstellenverträge | D23, D28 | AC-085–087, AC-097–098 |
 
 ## 4. Qualitäts- und Sicherheitsanforderungen
 

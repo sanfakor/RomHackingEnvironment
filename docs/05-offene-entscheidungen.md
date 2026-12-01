@@ -1,29 +1,39 @@
 # Offene Entscheidungen
 
-Dieses Dokument verhindert, dass Vorschläge versehentlich als festgelegte Projektentscheidungen behandelt werden.
+Dieses Dokument enthält nur Punkte, die tatsächlich noch nicht festgelegt sind. Bereits bestätigte Anforderungen werden nicht erneut als offene Fragen geführt.
 
-| Thema | Zu klärende Frage | Status |
+## Bereits festgelegte Vorgaben
+- Produkt: universelle ROM-Hacking-IDE für Konsolen, Handhelds, Retrocomputer und Arcade-Systeme.
+- Technische Grundrichtung: C++20-Kern, Qt-6-Oberfläche, CMake.
+- Zielbetriebssysteme: Windows, Linux und macOS.
+- Kostenloses Open-Source-Projekt, öffentlich auf GitHub.
+- KI optional; Kernfunktionen vollständig offline und ohne KI/Cloud nutzbar.
+- MAME als wichtige Arcade-Integration mit Parent/Clone, BIOS, Split/Merged und CHD-Unterstützung.
+- Originalschutz, nicht-destruktive Bearbeitung und keine automatische Ausführung importierter Dateien.
+
+## Noch offene Detailentscheidungen
+
+| Thema | Zu klärende Detailfrage | Status |
 |---|---|---|
-| Programmiersprache | Eine Kernsprache oder mehrere klar getrennte Komponenten? | Offen |
-| UI | CLI/TUI zuerst, GUI parallel oder später? | Offen |
-| GUI-Framework | Welche Optionen sind plattformübergreifend und wartbar? | Offen |
-| KI-Orchestrierung | Agentenframework, eigene Orchestrierung oder hybride Lösung? | Offen |
-| LLM-Anbindung | Lokale Modelle, APIs, OpenAI-kompatible Schnittstellen, Modellwechsel? | Offen |
-| Persistenz | Relationale Daten, Dateisystem, Suchindex oder Hybrid? | Offen |
-| Erweiterungssystem | Prozessisolation, Protokoll, Manifest, Versionierung und Berechtigungen? | Offen |
-| Emulatoren | MAME als priorisierte Arcade-Integration; welche weiteren Emulatoren? | Zu bewerten |
-| Debugger | Wie werden unterschiedliche Debugger-Fähigkeiten vereinheitlicht? | Offen |
-| Analysewerkzeuge | Welche Disassembler und Reverse-Engineering-Tools werden integriert? | Offen |
-| Patchformate | IPS, BPS, UPS, xdelta und plattformspezifische Formate? | Offen |
-| Lizenz | Welches Lizenzmodell passt zu Abhängigkeiten und Projektzielen? | Offen |
-| Betriebssysteme | Welche Systeme sollen zuerst unterstützt werden? | Offen |
+| Open-Source-Lizenz | Welche Lizenz passt zu gewünschter Nutzung und Abhängigkeiten? | Offen |
+| Qt 6 | Welche Qt-Module und Lizenz-/Deployment-Variante werden verwendet? | Offen |
+| Compiler/Toolchains | Welche Mindestversionen und CI-Matrizen für Windows, Linux und macOS? | Offen |
+| Plugin-IPC | In-Process-Plugins, separater Prozess oder Hybrid? | Offen |
+| Plugin-Manifest | Format, Signatur, Versionierung und Kompatibilitätsregeln? | Offen |
+| Persistenz | Dateibasiert, relationale Datenbank oder Hybrid? | Offen |
+| Editorpriorität | Welche Editoren bilden den ersten nutzbaren Umfang? | Zu priorisieren |
+| Emulatoren | Welche Konsolenemulatoren werden neben MAME zuerst integriert? | Zu priorisieren |
+| MAME-Schnittstelle | Welche Funktionen über Lua, Debugger-Konsole oder weitere Schnittstellen? | Zu spezifizieren |
+| KI-Adapter | Welche lokalen Laufzeitadapter und externen API-Standards? | Offen |
+| Entwicklungsagent | Welche Build-/Testumgebung und welche Freigabestufen für Änderungen? | Zu spezifizieren |
+| Paketierung | Installer, portable Pakete und Updateverfahren pro Betriebssystem? | Offen |
 
 ## Entscheidungsverfahren
-Grundlegende Technologie- und Architekturentscheidungen werden als Architecture Decision Records (ADR) dokumentiert. Ein ADR enthält Kontext, Problem, Alternativen, Kriterien, Entscheidung, Begründung, Konsequenzen und Status.
+Grundlegende Architektur- und Technologieentscheidungen werden als ADR dokumentiert. Ein ADR enthält Kontext, Alternativen, Kriterien, Entscheidung, Begründung, Konsequenzen und Status.
 
-## Nächste fachliche Klärungen
-1. Welche Funktionen müssen in der ersten nutzbaren Version zwingend enthalten sein?
-2. Soll MAME primäre Arcade-Umgebung oder ein Adapter unter mehreren sein?
-3. Soll die erste Bedienoberfläche ausschließlich CLI/TUI sein oder von Beginn an eine GUI mitgeplant werden?
-4. Wie sollen KI-Autonomie, manuelle Kontrolle und Freigaben bei Dateiänderungen austariert werden?
-5. Welche Betriebssysteme sollen zuerst unterstützt werden?
+## Nächste Planungsaufgaben
+1. Alle Editorgruppen mit konkreten Funktionen und Datenmodellen spezifizieren.
+2. MAME-Set-Verwaltung und Debugger-Funktionen detaillieren.
+3. Sicherheitsmodell und Plugin-Berechtigungen festschreiben.
+4. Offline-Kern und optionale KI sauber voneinander abgrenzen.
+5. Abnahmekriterien und priorisierte erste Produktversion definieren.

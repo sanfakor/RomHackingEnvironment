@@ -46,6 +46,8 @@ Dieses Repository enthält ausschließlich die **Planung und Spezifikation**. Di
 | [Agentenstatus und Wiederherstellung](docs/24-entwicklungsagent-status-und-wiederherstellung.md) | Checkpoints, Modellwechsel und Recovery |
 | [Build-, Test- und Release-Spezifikation](docs/25-build-test-und-release-spezifikation.md) | Buildmatrix, Testpyramide, CI und Release |
 | [Werkzeugbewertung](docs/26-emulator-und-reverse-engineering-werkzeugbewertung.md) | Dokumentationsbasierte Bewertung von Emulatoren und RE-Werkzeugen |
+| [Technische Referenzprofile](docs/27-technische-referenzprofile.md) | Zehn konkrete Plattformfälle mit Hardware-, Speicher- und Testprofilen |
+| [Modulweise Daten- und Schnittstellenverträge](docs/28-modulweise-daten-und-schnittstellenvertraege.md) | Eingaben, Ausgaben, Fähigkeiten und Invarianten jedes Werkzeugmoduls |
 
 ## Planungsstatus
 

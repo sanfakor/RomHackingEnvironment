@@ -1,31 +1,44 @@
 # Architekturkonzept
 
-## Architekturziele
-Die Architektur soll plattformneutral, modular, lokal betreibbar, erweiterbar und überprüfbar sein. Sie muss unterschiedliche CPU-Architekturen, ROM-Formate, Emulatoren und Debugger berücksichtigen. Die folgenden Bausteine sind logische Schichten, keine Festlegung auf konkrete Technologien.
+## Technische Grundrichtung
+Die vorgegebene technische Richtung lautet:
+- **C++20:** Kern-Engine und performancekritische Komponenten.
+- **Qt 6:** plattformübergreifende IDE-Oberfläche und UI-Komponenten.
+- **CMake:** Build- und Projektkonfiguration.
+- **Zielbetriebssysteme:** Windows, Linux und macOS.
 
-## Vorgeschlagene Schichten
-1. **Bedienung:** CLI/TUI als effizienter, skriptbarer Einstieg; GUI als mögliche parallele oder spätere Oberfläche.
-2. **Projektkern:** Projekt- und Sitzungsverwaltung, Aufgaben, Artefakte, Versionen, Metadaten und Sicherheitsrichtlinien.
-3. **Analyse und Ausführung:** Binäranalyse, Vergleich, Disassembly, Debugging, Laufzeitbeobachtung, Patch-Verarbeitung und Tests.
-4. **Integrationen:** Emulator-, Debugger-, Disassembler-, Reverse-Engineering-, Skript- und Import/Export-Adapter.
-5. **KI-Orchestrierung:** Aufgabenzerlegung, Priorisierung, spezialisierte Agenten, Werkzeugauswahl, Ergebnisprüfung und Berichte.
-6. **Wissen und Persistenz:** Projektgedächtnis, zentrales Plattformwissen, Indizierung, Protokolle und Provenienz.
+Konkrete Qt-Module, Bibliotheken, Compiler-Mindestversionen und Paketierungswege müssen in späteren Architekturentscheidungen präzisiert werden. Die Grundrichtung ist keine Aufforderung, bereits jetzt Anwendungscode zu erstellen.
+
+## Architekturziele
+Modularität, Plattformneutralität, Offline-Betrieb, Erweiterbarkeit, Sicherheit und nachvollziehbare Datenflüsse. Das Kernsystem darf weder von einem KI-Anbieter noch von einer Cloud oder einem einzelnen Emulator abhängig sein.
+
+## Vorgeschlagene logische Schichten
+1. **IDE und UI:** Qt-basierte Hauptanwendung, Projektbrowser, Editorbereiche, Docking/Layouts, Werkzeugfenster und Einstellungen.
+2. **Core Engine:** Projektmodell, Artefaktverwaltung, Dateizugriff, Formaterkennung, Aufgaben, Versionen und Sicherheitsrichtlinien.
+3. **Editor-Framework:** gemeinsame Dokument-/Datenmodelle, Ansichten, Undo/Redo, Transaktionen, Diff und Speichern/Export.
+4. **Plattform- und Formatdienste:** CPU-/Adressraumprofile, ROM-Layouts, Dateisysteme, Kompression, Zeichensätze und Assetformate.
+5. **Analyse und Debugging:** Hex-/Binäranalyse, Disassembly, Symbolik, Emulatorsteuerung, Traces und Testausführung.
+6. **Integrations- und Plugin-Schicht:** Emulator-, Debugger-, Disassembler-, Patch-, Import/Export- und Editor-Erweiterungen.
+7. **Optionale KI-Schicht:** lokale oder externe Modelladapter, Agentenorchestrierung, Kontext und Ergebnisprüfung; vollständig abschaltbar.
+8. **Persistenz:** Projektmetadaten, Einstellungen, Notizen, Symbole, Patches, Logs, Testresultate und Wissensdaten.
+
+## Editor-Architektur
+Editoren sollen gemeinsame Infrastruktur nutzen, aber spezialisierte Datenmodelle besitzen. Ein Editor muss Format, Plattform, Adress-/Offsetbezug, Validierungsregeln, Änderungsmodell und Exportverhalten deklarieren. Nicht unterstützte oder unbekannte Strukturen werden nicht als editierbar ausgegeben.
 
 ## Plattformprofile
-Ein Profil beschreibt mindestens Systemfamilie und Hardwarevariante, CPU(s), Endianness, Adressräume, ROM-/Speicherlayout, Dateiformate, relevante Grafik-/Audio-Komponenten, Emulator-/Debugger-Fähigkeiten sowie bekannte Einschränkungen und Referenzquellen. Profile sollen gemeinsame Eigenschaften vererben können.
+Ein Profil beschreibt Systemfamilie und Hardwarevariante, CPU(s), Endianness, Adressräume, Speicher-/ROM-Layout, Dateiformate, relevante Grafik-/Audio-Komponenten, Emulator-/Debugger-Fähigkeiten und Einschränkungen. Profile sollen gemeinsame Eigenschaften vererben können.
 
-## Erweiterungsmodell
-Erweiterungen deklarieren unterstützte Plattformen, benötigte Werkzeuge und Versionen, bereitgestellte Fähigkeiten, Ein-/Ausgabeformate, Berechtigungen und Kompatibilität. Installation allein darf keine uneingeschränkten Datei- oder Prozessrechte verleihen.
+## Emulator- und Debugger-Adapter
+Ein einheitlicher Adaptervertrag bildet gemeinsame Konzepte wie Start/Stop, Reset, Pause, Register, Speicherzugriff, Break-/Watchpoints, Disassembly, Trace und Screenshot ab. Adapter melden explizit, welche Fähigkeiten tatsächlich unterstützt werden. MAME ist ein priorisierter Arcade-Adapter, nicht die einzige mögliche Emulatorintegration.
 
-## Wissens- und Kontexttrennung
-- **Projektwissen:** konkrete Erkenntnisse und vertrauliche Daten eines Projekts.
-- **Plattformwissen:** wiederverwendbare Informationen zu Hardware, Formaten und Werkzeugen.
-- **Laufzeitkontext:** flüchtiger Zustand einer konkreten Emulator-/Debugger-Sitzung.
+## Plugin-Modell
+Plugins deklarieren Fähigkeiten, Plattformen, Dateitypen, Abhängigkeiten, Versionen und Berechtigungen. Die Architektur muss Plugins isolieren und Rechte minimieren; siehe [Plugin-System](10-plugin-system.md).
 
-Flüchtige Zustände dürfen nicht als dauerhaft gesicherte Fakten ausgegeben werden.
+## KI als optionale Schicht
+Ohne KI muss die IDE vollständig benutzbar bleiben. KI darf keine zwingende Abhängigkeit im Start-, Projekt-, Editor-, Build- oder Testpfad sein. Netzwerkzugriff externer Modelle ist standardmäßig deaktiviert und muss bewusst aktiviert werden.
 
-## Sicherheit
-Originalmaterial wird schreibgeschützt behandelt. Werkzeuge erhalten nur notwendige Rechte. Netzwerkzugriffe sind konfigurierbar und begrenzt. Agentenaktionen werden protokolliert. Riskante oder irreversible Aktionen benötigen zusätzliche Schutzmaßnahmen.
+## Daten- und Sicherheitsmodell
+Originalmaterial, Arbeitskopien, generierte Artefakte und temporäre Emulatorzustände werden getrennt verwaltet. Schreibvorgänge erfolgen kontrolliert und nachvollziehbar. Eingehende Dateien werden niemals automatisch ausgeführt.
 
-## Technologieoffenheit
-Programmiersprache, UI-Framework, Datenbank, IPC, Plugin-Protokoll und KI-Framework bleiben offen, bis sie anhand dokumentierter Kriterien bewertet und in Architekturentscheidungen festgehalten wurden.
+## Noch zu präzisieren
+Konkrete Bibliotheken, Datenbank, Plugin-IPC, Qt-Module, Paketierung, Signierung und Lizenz werden anhand dokumentierter Kriterien bewertet.

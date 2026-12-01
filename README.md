@@ -67,6 +67,7 @@ RHE is being planned and documented with substantial assistance from AI. AI cont
 | [Gepinnte MAME-Quelllandkarte](docs/32-gepinnte-mame-quelllandkarte.md) | Commit-gepinnte MAME-Treiberpfade, Blob-IDs, Fundstellen und offene Prüfungen |
 
 | [Plattformprofile und Referenzkonfigurationen](docs/33-plattformprofile-und-referenzkonfigurationen.md) | Zehn festgelegte Konsolen-/Handheld-/Arcade-Referenzfälle und konkrete Profilidentitäten |
+| [Machbarkeitstest autonomer Entwicklungsagent](docs/34-machbarkeitstest-autonomer-entwicklungsagent.md) | Reproduzierbarer Test für autonome Planungsvervollständigung ohne Chatverlauf |
 
 ## Planungsstatus
 

@@ -1,24 +1,31 @@
 # RomHackingEnvironment
 
-**Planungs- und Spezifikationsprojekt für eine universelle ROM-Hacking-Umgebung**
+**Universelle, plattformübergreifende ROM-Hacking-IDE – Planungsrepository**
 
-Die RHE soll eine lokal betreibbare, modulare Arbeitsumgebung für die Untersuchung, Veränderung, das Debugging und die Validierung von Videospielsoftware werden. Sie richtet sich an **alle Konsolen und Videospielautomaten** – ausdrücklich auch an Neo Geo, CPS-1/CPS-2/CPS-3, Sega NAOMI und weitere Arcade-Plattformen.
+Die RomHackingEnvironment (RHE) wird als kostenlose Open-Source-IDE für ROM-Hacking, Game-Modding und Reverse Engineering konzipiert. Zielplattformen sind **alle Videospielkonsolen, Handhelds, Retrocomputer und Arcade-Systeme**. Dazu gehören ausdrücklich Neo Geo, CPS-1/CPS-2/CPS-3, Sega NAOMI und weitere Automatenplattformen.
 
-Dieses Repository enthält zunächst ausschließlich die **Planungsebene**: Vision, Umfang, Anforderungen, Architektur, Arbeitsabläufe, Roadmap und offene Entscheidungen. Es wird hier noch keine Anwendung programmiert. Technologieentscheidungen bleiben offen, bis sie gemeinsam bewertet und beschlossen wurden.
+Dieses Repository enthält ausschließlich die **Planung und Spezifikation**. Die Anwendung wird hier noch nicht programmiert. Die technische Grundrichtung ist C++20 für die Engine, Qt 6 für die Benutzeroberfläche und CMake für den Build; Zielbetriebssysteme sind Windows, Linux und macOS.
+
+## Verbindliche Produktgrundsätze
+- Vollständige ROM-Hacking-Arbeitsumgebung mit spezialisierten Editoren und Werkzeugen.
+- KI ist optional. Kernfunktionen müssen offline und vollständig ohne KI/Cloud nutzbar sein.
+- MAME-Integration einschließlich korrekter Verwaltung komplexer Arcade-ROM-Sets.
+- Nicht-destruktive Arbeitsweise und konsequenter Schutz der Originaldateien.
+- Modulare Erweiterungen mit begrenzten Berechtigungen.
+- Autonomer Entwicklungsagent als optionales Werkzeug für Bauen, Testen, Fehleranalyse und Dokumentation.
 
 ## Dokumentation
-- [Projektauftrag](docs/00-projektauftrag.md)
-- [Umfang und Plattformabdeckung](docs/01-umfang-und-plattformen.md)
-- [Funktionale Anforderungen](docs/02-funktionale-anforderungen.md)
-- [Architekturkonzept](docs/03-architekturkonzept.md)
-- [Roadmap](docs/04-roadmap.md)
-- [Offene Entscheidungen](docs/05-offene-entscheidungen.md)
+- [Projektauftrag](00-projektauftrag.md)
+- [Umfang und Plattformabdeckung](01-umfang-und-plattformen.md)
+- [Funktionale Anforderungen](02-funktionale-anforderungen.md)
+- [Architekturkonzept](03-architekturkonzept.md)
+- [Roadmap](04-roadmap.md)
+- [Offene Entscheidungen](05-offene-entscheidungen.md)
+- [Editoren und Werkzeugmodule](06-editoren-und-werkzeugmodule.md)
+- [MAME und Arcade-ROM-Verwaltung](07-mame-und-arcade-romverwaltung.md)
+- [KI und autonomer Entwicklungsagent](08-ki-und-entwicklungsagent.md)
+- [Sicherheit und Arbeitsweise](09-sicherheit-und-arbeitsweise.md)
+- [Plugin- und Erweiterungssystem](10-plugin-system.md)
+- [Plattform- und Kompatibilitätsmatrix](11-plattformmatrix.md)
 
-## Grundsätze
-- Konsolen und Arcade-Systeme sind gleichwertige Zielbereiche.
-- MAME wird als wichtige mögliche Integration für Arcade-Debugging eingeplant.
-- KI unterstützt Analyse, Planung und Dokumentation; Ergebnisse bleiben nachvollziehbar und überprüfbar.
-- Originalmaterial bleibt von veränderten Arbeitsständen getrennt.
-- Plattformen und Werkzeuge werden modular über Profile und Adapter eingebunden.
-
-**Aktueller Status:** Anforderungs- und Architekturplanung. Keine Implementierung.
+**Projektstatus:** Anforderungs- und Architekturplanung. Keine Anwendungsimplementierung.

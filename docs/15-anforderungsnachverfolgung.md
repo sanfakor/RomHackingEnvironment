@@ -37,7 +37,7 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 | D27 | Technische Referenzprofile |
 | D28 | Modulweise Daten- und Schnittstellenverträge |
 
-## 3. Funktionale Rückverfolgbarkeit
+| D29 | Format- und Kompressionskatalog |\n| D30 | Evidenz- und Testdatenregister |\n\n## 3. Funktionale Rückverfolgbarkeit
 
 | Anforderungs-ID | Themenbereich | Spezifikationsdokumente | Abnahmekriterien |
 |---|---|---|---|
@@ -49,9 +49,9 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 | FR-023 | Texteditor | D02, D06, D12, D28 | AC-023–025 |
 | FR-024 | Audio-Werkzeuge | D02, D06, D12, D21, D27, D28 | AC-027–028, AC-081 |
 | FR-025 | Code/Disassembly | D02, D03, D06, D11, D12, D18, D27, D28 | AC-030–031 |
-| FR-026 | Kompression | D02, D06, D12, D28 | AC-032–033 |
-| FR-027 | Dateisystem/Container | D02, D06, D12, D27, D28 | AC-034 |
-| FR-028 | Patch-Werkzeuge | D02, D06, D12, D23, D28 | AC-035–037 |
+| FR-026 | Kompression | D02, D06, D12, D28, D29, D30 | AC-032–033, AC-099–105 |
+| FR-027 | Dateisystem/Container | D02, D06, D12, D27, D28, D29, D30 | AC-034, AC-099–105 |
+| FR-028 | Patch-Werkzeuge | D02, D06, D12, D23, D28, D29 | AC-035–037, AC-099, AC-101 |
 | FR-029 | Asset/Script/Cheat/Memory | D02, D06, D08, D09, D10, D12 | AC-060, AC-062–064 |
 | FR-030–034 | Analyse, Adressen, Profile | D02, D03, D11, D12, D17, D18, D21, D22, D23, D27, D28 | AC-010–016, AC-030–033, AC-050–052, AC-082–087 |
 | FR-040–045 | Emulatoren und Debugging | D02, D03, D07, D11, D19, D26, D27, D28 | AC-047–048, AC-053–055 |
@@ -62,7 +62,7 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 
 | Querschnitt | Hardware-/Speicherarchitektur | D03, D18, D21, D22, D23, D27 | AC-080–084, AC-095–096 |
 | Querschnitt | Modellunabhängiger Entwicklungsagent | D16, D20, D24, D25 | AC-088–094 |
-| Querschnitt | Modulweise Daten-/Schnittstellenverträge | D23, D28 | AC-085–087, AC-097–098 |
+| Querschnitt | Modulweise Daten-/Schnittstellenverträge | D23, D28, D29 | AC-085–087, AC-097–101 |\n| Querschnitt | Evidenz, Testdaten und Quellenpflege | D25, D27, D29, D30 | AC-092, AC-096, AC-102–105 |
 
 ## 4. Qualitäts- und Sicherheitsanforderungen
 

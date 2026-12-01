@@ -22,7 +22,20 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 | D11 | Plattformmatrix |
 | D12 | Detaillierte Editor-Spezifikationen |
 | D13 | Prioritäten und Abhängigkeiten |
-| D14 | Abnahmekriterien |\n| D16 | Autonomer Entwicklungsprozess |\n| D17 | Plattformfamilien-Katalog |\n| D18 | CPU- und Hardwarearchitekturen |\n| D19 | Emulator- und Debugger-Integrationen |\n| D20 | Entwicklungsagent-Abnahmekriterien |\n| D21 | Grafik-, Audio- und Speicherarchitekturen |\n| D22 | Plattform-Referenzkatalog |\n| D23 | Datenmodelle und Modulverträge |\n| D24 | Agentenstatus und Wiederherstellung |\n| D25 | Build-, Test- und Release-Spezifikation |\n| D26 | Emulator- und Reverse-Engineering-Werkzeugbewertung |
+| D14 | Abnahmekriterien |
+| D16 | Autonomer Entwicklungsprozess |
+| D17 | Plattformfamilien-Katalog |
+| D18 | CPU- und Hardwarearchitekturen |
+| D19 | Emulator- und Debugger-Integrationen |
+| D20 | Entwicklungsagent-Abnahmekriterien |
+| D21 | Grafik-, Audio- und Speicherarchitekturen |
+| D22 | Plattform-Referenzkatalog |
+| D23 | Datenmodelle und Modulverträge |
+| D24 | Agentenstatus und Wiederherstellung |
+| D25 | Build-, Test- und Release-Spezifikation |
+| D26 | Emulator- und Reverse-Engineering-Werkzeugbewertung |
+| D27 | Technische Referenzprofile |
+| D28 | Modulweise Daten- und Schnittstellenverträge |
 
 ## 3. Funktionale Rückverfolgbarkeit
 
@@ -31,23 +44,27 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 | FR-001–005 | Projekte, Sitzungen, Artefakte | D00, D02, D03, D09, D14 | AC-001, AC-004, AC-005 |
 | FR-010–014 | Import, Integrität, unbekannte Formate | D02, D09, D11, D12 | AC-002, AC-003, AC-006, AC-060, AC-061 |
 | FR-020 | Hex-/Binäreditor | D02, D06, D12, D13 | AC-010–017 |
-| FR-021 | Grafik-/Tile-Editor | D02, D06, D12, D13, D21 | AC-020–022, AC-080 |
-| FR-022 | Map-/Level-Editor | D02, D06, D12, D13 | AC-026 |
-| FR-023 | Texteditor | D02, D06, D12 | AC-023–025 |
-| FR-024 | Audio-Werkzeuge | D02, D06, D12, D21 | AC-027–028, AC-081 |
-| FR-025 | Code/Disassembly | D02, D03, D06, D11, D12 | AC-030–031 |
-| FR-026 | Kompression | D02, D06, D12 | AC-032–033 |
-| FR-027 | Dateisystem/Container | D02, D06, D12 | AC-034 |
-| FR-028 | Patch-Werkzeuge | D02, D06, D12 | AC-035–037 |
+| FR-021 | Grafik-/Tile-Editor | D02, D06, D12, D13, D21, D27, D28 | AC-020–022, AC-080 |
+| FR-022 | Map-/Level-Editor | D02, D06, D12, D13, D27, D28 | AC-026 |
+| FR-023 | Texteditor | D02, D06, D12, D28 | AC-023–025 |
+| FR-024 | Audio-Werkzeuge | D02, D06, D12, D21, D27, D28 | AC-027–028, AC-081 |
+| FR-025 | Code/Disassembly | D02, D03, D06, D11, D12, D18, D27, D28 | AC-030–031 |
+| FR-026 | Kompression | D02, D06, D12, D28 | AC-032–033 |
+| FR-027 | Dateisystem/Container | D02, D06, D12, D27, D28 | AC-034 |
+| FR-028 | Patch-Werkzeuge | D02, D06, D12, D23, D28 | AC-035–037 |
 | FR-029 | Asset/Script/Cheat/Memory | D02, D06, D08, D09, D10, D12 | AC-060, AC-062–064 |
-| FR-030–034 | Analyse, Adressen, Profile | D02, D03, D11, D12, D17, D18, D21, D22 | AC-010–016, AC-030–033, AC-050–052, AC-082–084 |
-| FR-040–045 | Emulatoren und Debugging | D02, D03, D07, D11, D19, D26 | AC-047–048, AC-053–055 |
-| FR-050–056 | Arcade-ROM-Verwaltung | D02, D07, D11 | AC-040–046 |
+| FR-030–034 | Analyse, Adressen, Profile | D02, D03, D11, D12, D17, D18, D21, D22, D23, D27, D28 | AC-010–016, AC-030–033, AC-050–052, AC-082–087 |
+| FR-040–045 | Emulatoren und Debugging | D02, D03, D07, D11, D19, D26, D27, D28 | AC-047–048, AC-053–055 |
+| FR-050–056 | Arcade-ROM-Verwaltung | D02, D07, D11, D22, D27, D28 | AC-040–046 |
 | FR-060–067 | Änderungen, Patches und Tests | D02, D06, D09, D12, D14, D23, D25 | AC-002, AC-004, AC-013–017, AC-035–037, AC-085–087, AC-091–094 |
 | FR-070–075 | Optionale KI und Agenten | D02, D08, D09, D16, D20, D24 | AC-064–066, AC-088–090 |
 | FR-080–084 | Erweiterbarkeit und Bedienung | D02, D03, D09, D10, D11 | AC-051–052, AC-062–064, AC-070–074 |
 
-| Querschnitt | Hardware-/Speicherarchitektur | D03, D18, D21, D22, D23 | AC-080–087 |\n| Querschnitt | Modellunabhängiger Entwicklungsagent | D16, D20, D24, D25 | AC-088–094 |\n\n## 4. Qualitäts- und Sicherheitsanforderungen
+| Querschnitt | Hardware-/Speicherarchitektur | D03, D18, D21, D22, D23, D27 | AC-080–087 |
+| Querschnitt | Modellunabhängiger Entwicklungsagent | D16, D20, D24, D25 | AC-088–094 |
+| Querschnitt | Modulweise Daten-/Schnittstellenverträge | D23, D28 | AC-085–087 |
+
+## 4. Qualitäts- und Sicherheitsanforderungen
 
 Querschnittsanforderungen wie Originalschutz, Offline-Betrieb, Plattformübergreifbarkeit, Fehlerbehandlung und Plugin-Isolation sind zusätzlich in D09, D10 und D14 beschrieben. Sie gelten für alle betroffenen Module, auch wenn sie in der Tabelle nicht jeder einzelnen FR-Zeile wiederholt zugeordnet sind.
 

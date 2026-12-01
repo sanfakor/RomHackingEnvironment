@@ -1,7 +1,7 @@
 # Umfang und Plattformabdeckung
 
 ## Grundsatz
-Die RHE ist eine universelle ROM-Hacking-IDE. Ziel sind alle Videospielkonsolen, Handhelds, Retrocomputer und Arcade-Systeme. Die Plattformliste bleibt offen und erweiterbar; keine Hersteller- oder Systemfamilie ist grundsätzlich ausgeschlossen.
+Die RHE ist eine universelle ROM-Hacking-IDE mit modular erweiterbarem Plattformmodell. Der erste Planungs- und Referenzumfang konzentriert sich auf Videospielkonsolen, Handhelds und Arcade-Systeme. Heim-/Retrocomputer werden für diesen ersten Entwurf ausdrücklich zurückgestellt und können später ergänzt werden. Die Plattformliste bleibt offen und erweiterbar.
 
 ## Konsolen und Handhelds
 Zu berücksichtigen sind 8-, 16-, 32- und 64-Bit-Systeme, Handhelds, modulbasierte Systeme, Flash-Speicher, Disketten, optische Medien und hybride Formate. Dazu zählen unter anderem Plattformen von Atari, Nintendo, Sega, Sony, Microsoft, NEC, SNK und weiteren Herstellern.

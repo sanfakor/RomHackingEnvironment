@@ -23,12 +23,8 @@ Jede konkrete Plattform wird als Profil mit Hersteller, Systemfamilie, Modell, R
 - Systeme mit ARM-, x86-, MIPS-, SH- und proprietären CPU-Familien;
 - Systeme mit separaten Grafik-/Audio-Prozessoren.
 
-### 2.3 Heimcomputer und Retrocomputer
-- 8-/16-/32-Bit-Heimcomputer;
-- BASIC- und ROM-basierte Systeme;
-- Disketten-, Band-, Festplatten- und Cartridge-Systeme;
-- Systeme mit Erweiterungsbussen und Zusatzprozessoren;
-- Computer mit mehreren Betriebssystemen, Dateisystemen oder Bootformaten.
+### 2.3 Heimcomputer und Retrocomputer – spätere Erweiterung
+Diese Plattformklasse ist nicht Teil des ersten Planungs- und Referenzumfangs. Die Taxonomie kann später 8-/16-/32-Bit-Heimcomputer, BASIC-/ROM-basierte Systeme, Disketten-/Band-/Festplattenmedien, Erweiterungsbusse und Dateisysteme aufnehmen.
 
 ### 2.4 Arcade und Spielautomaten
 - diskrete Logik- und frühe Mikroprozessorboards;
@@ -40,11 +36,8 @@ Jede konkrete Plattform wird als Profil mit Hersteller, Systemfamilie, Modell, R
 - Neo Geo MVS/AES, Capcom CPS-1/CPS-2/CPS-3, Sega NAOMI und verwandte Systeme ausdrücklich im Zielumfang;
 - Taito-, Namco-, Konami-, Irem-, Atari- und weitere Herstellerfamilien.
 
-### 2.5 Weitere spielrelevante Computerplattformen
-- DOS-/PC-basierte Spieleumgebungen;
-- frühe Windows- und andere Desktop-Spielplattformen;
-- Workstations und spezialisierte Systeme, sofern ROM-/Firmware-/Asset-Analyse relevant ist;
-- eingebettete und proprietäre Systeme mit dokumentierbaren Speicher- und Medienformaten.
+### 2.5 Weitere spielrelevante Computerplattformen – spätere Erweiterung
+DOS-/PC-basierte Spieleumgebungen, Desktop-Spielplattformen, Workstations und eingebettete Computersysteme sind für eine spätere Erweiterung vorgemerkt, aber nicht Teil der ersten Referenzserie.
 
 ## 3. Plattforminventar und Vollständigkeitsprinzip
 

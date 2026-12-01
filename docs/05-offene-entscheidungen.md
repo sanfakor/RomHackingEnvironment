@@ -71,3 +71,17 @@ Grundlegende Architektur- und Technologieentscheidungen werden als ADR dokumenti
 3. Noch offene Technologieentscheidungen anhand nachvollziehbarer Kriterien bewerten.
 4. Abnahmekriterien und Rückverfolgbarkeit mit dem Projektinhaber durchgehen.
 5. Erst nach vollständiger Planung und ausdrücklicher Freigabe mit Implementierung beginnen.
+
+
+## Aktualisierter Planungsstand nach D27 und D28
+
+Die zehn Referenzfälle sind jetzt als technische Profile strukturiert; die Modulgruppen aus D06/D12 besitzen modulweise Daten- und Schnittstellenverträge. Die folgenden Aufgaben bleiben vor einer Implementierungsfreigabe offen:
+
+1. CPS-3, NAOMI, Saturn und SNES: vollständige revisionsgenaue Speicher-/Register-/DMA-Profile aus Primärquellen und festgelegtem MAME-Quellstand ergänzen.
+2. Für alle zehn Profile konkrete Revisionen, BIOS-/Firmwarestände und legal nutzbare Testdaten festlegen.
+3. Pro Modul die konkreten Formatfamilien/Kompressionsverfahren/Container und deren Priorität katalogisieren.
+4. Plugin-Isolation, Projektpersistenz, Projektdateiformat, Lizenz und Toolchain als ADR-Entscheidungen vorbereiten.
+5. Die Traceability-Matrix automatisierbar gegen alle FR-/AC-IDs prüfen; fehlende oder verwaiste Anforderungen schließen.
+6. Den Gesamtplan gegen universellen Plattformumfang, Offlinefähigkeit, Originalschutz und Modellunabhängigkeit auf Widersprüche prüfen.
+
+D27/D28 sind Spezifikationen, keine Implementierungsfreigabe.

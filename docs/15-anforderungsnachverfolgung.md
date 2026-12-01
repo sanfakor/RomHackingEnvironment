@@ -36,10 +36,11 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 | D26 | Emulator- und Reverse-Engineering-Werkzeugbewertung |
 | D27 | Technische Referenzprofile |
 | D28 | Modulweise Daten- und Schnittstellenverträge |
-
 | D29 | Format- und Kompressionskatalog |
 | D30 | Evidenz- und Testdatenregister |
-| D31 | Vertiefte Referenzfälle und MAME-Quellcodeauswertung |\n| D32 | Gepinnte MAME-Quelllandkarte |\n| D33 | Plattformprofile und Referenzkonfigurationen |
+| D31 | Vertiefte Referenzfälle und MAME-Quellcodeauswertung |
+| D32 | Gepinnte MAME-Quelllandkarte |
+| D33 | Plattformprofile und Referenzkonfigurationen |
 
 ## 3. Funktionale Rückverfolgbarkeit
 
@@ -57,8 +58,8 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 | FR-027 | Dateisystem/Container | D02, D06, D12, D27, D28, D29, D30 | AC-034, AC-099–105 |
 | FR-028 | Patch-Werkzeuge | D02, D06, D12, D23, D28, D29 | AC-035–037, AC-099, AC-101 |
 | FR-029 | Asset/Script/Cheat/Memory | D02, D06, D08, D09, D10, D12 | AC-060, AC-062–064 |
-| FR-030–034 | Analyse, Adressen, Profile | D02, D03, D11, D12, D17, D18, D21, D22, D23, D27, D28 | AC-010–016, AC-030–033, AC-050–052, AC-082–087 |
-| FR-040–045 | Emulatoren und Debugging | D02, D03, D07, D11, D19, D26, D27, D28, D31, D32 | AC-047–048, AC-053–055, AC-106–107, AC-109 |
+| FR-030–034 | Analyse, Adressen, Profile | D02, D03, D11, D12, D17, D18, D21, D22, D23, D27, D28, D33 | AC-010–016, AC-030–033, AC-050–052, AC-082–087, AC-095–096, AC-113–114 |
+| FR-040–045 | Emulatoren und Debugging | D02, D03, D07, D11, D19, D26, D27, D28, D31, D32, D33 | AC-047–048, AC-053–055, AC-106–107, AC-109, AC-114 |
 | FR-050–056 | Arcade-ROM-Verwaltung | D02, D07, D11, D22, D27, D28, D31, D32 | AC-040–046, AC-106, AC-108–109 |
 | FR-060–067 | Änderungen, Patches und Tests | D02, D06, D09, D12, D14, D23, D25 | AC-002, AC-004, AC-013–017, AC-035–037, AC-085–087, AC-091–094 |
 | FR-070–075 | Optionale KI und Agenten | D02, D08, D09, D16, D20, D24 | AC-064–066, AC-088–090 |
@@ -69,7 +70,9 @@ Die Zuordnung ist eine Planungsbaseline. Eine Zuordnung bedeutet nicht, dass die
 | Querschnitt | Modulweise Daten-/Schnittstellenverträge | D23, D28, D29 | AC-085–087, AC-097–101 |
 | Querschnitt | Evidenz, Testdaten und Quellenpflege | D25, D27, D29, D30, D31, D32, D33 | AC-092, AC-096, AC-102–106, AC-109, AC-110–114 |
 
-| Querschnitt | Plattformreferenzprofile und Archividentifikation | D17, D22, D30, D33 | AC-095–096, AC-102–105, AC-110–114 |\n\n## 4. Qualitäts- und Sicherheitsanforderungen
+| Querschnitt | Plattformreferenzprofile und Archividentifikation | D17, D22, D30, D33 | AC-095–096, AC-102–105, AC-110–114 |
+
+## 4. Qualitäts- und Sicherheitsanforderungen
 
 Querschnittsanforderungen wie Originalschutz, Offline-Betrieb, Plattformübergreifbarkeit, Fehlerbehandlung und Plugin-Isolation sind zusätzlich in D09, D10 und D14 beschrieben. Sie gelten für alle betroffenen Module, auch wenn sie in der Tabelle nicht jeder einzelnen FR-Zeile wiederholt zugeordnet sind.
 
